@@ -12,113 +12,111 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-20 19:11**（Asia/Shanghai），展示今日榜单前 50。
+> 数据更新于 **2026-12-21 00:20**（Asia/Shanghai），展示今日榜单前 50。
 
 ### 微博
 
-1. [领导要求43秒无删减剪成30秒](https://s.weibo.com/weibo?q=%E9%A2%86%E5%AF%BC%E8%A6%81%E6%B1%8243%E7%A7%92%E6%97%A0%E5%88%A0%E5%87%8F%E5%89%AA%E6%88%9030%E7%A7%92) — 229.6万 · 新
-2. [星光大赏节目单](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E8%8A%82%E7%9B%AE%E5%8D%95) — 139.7万 · 热
-3. [央视曝光吴小姐韩代物流造假](https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E7%89%A9%E6%B5%81%E9%80%A0%E5%81%87) — 117.4万 · 热
-4. [日本上空出现大量乌鸦宛如末日景象](https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1%23) — 116.7万 · 热
-5. [全国高标准农田超10亿亩](https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E8%B6%8510%E4%BA%BF%E4%BA%A9%23) — 116.2万
-6. [星光大赏红毯](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E7%BA%A2%E6%AF%AF) — 115.8万 · 新
-7. [病猪事件60人被采取刑事强制措施](https://s.weibo.com/weibo?q=%23%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B660%E4%BA%BA%E8%A2%AB%E9%87%87%E5%8F%96%E5%88%91%E4%BA%8B%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD%23) — 104.3万
-8. [奥司他韦或增危重流感患者死亡风险](https://s.weibo.com/weibo?q=%23%E5%A5%A5%E5%8F%B8%E4%BB%96%E9%9F%A6%E6%88%96%E5%A2%9E%E5%8D%B1%E9%87%8D%E6%B5%81%E6%84%9F%E6%82%A3%E8%80%85%E6%AD%BB%E4%BA%A1%E9%A3%8E%E9%99%A9%23) — 95万 · 新
-9. [白小纯输了](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BE%93%E4%BA%86) — 88.6万 · 热
-10. [好声音学员伍佳丽离世](https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96%23) — 87.2万 · 热
-11. [年轻人的冰箱是没有塑料袋的](https://s.weibo.com/weibo?q=%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E5%86%B0%E7%AE%B1%E6%98%AF%E6%B2%A1%E6%9C%89%E5%A1%91%E6%96%99%E8%A2%8B%E7%9A%84) — 78.3万 · 新
-12. [中国以自身发展为世界提供新机遇](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87%23) — 68.5万
-13. [考研数学](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6) — 66.3万
-14. [一组数据读懂经济脉动新活力](https://s.weibo.com/weibo?q=%23%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E8%AF%BB%E6%87%82%E7%BB%8F%E6%B5%8E%E8%84%89%E5%8A%A8%E6%96%B0%E6%B4%BB%E5%8A%9B%23) — 65.5万
-15. [脑瘫女孩被帅小伙倒追已结婚怀孕](https://s.weibo.com/weibo?q=%23%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%23) — 61万 · 新
-16. [青稚白小纯运动会请假](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BF%90%E5%8A%A8%E4%BC%9A%E8%AF%B7%E5%81%87%23) — 59.5万
-17. [人民日报谈发朋友圈幸福者退让](https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%B0%88%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%B9%B8%E7%A6%8F%E8%80%85%E9%80%80%E8%AE%A9) — 55万
-18. [星光大赏座位图](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%BA%A7%E4%BD%8D%E5%9B%BE) — 54.6万 · 新
-19. [横店暴雪必出爆剧](https://s.weibo.com/weibo?q=%23%E6%A8%AA%E5%BA%97%E6%9A%B4%E9%9B%AA%E5%BF%85%E5%87%BA%E7%88%86%E5%89%A7%23) — 53.8万 · 新
-20. [考研408](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94408) — 53.8万
-21. [星光大赏内场](https://s.weibo.com/weibo?q=%23%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%86%85%E5%9C%BA%23) — 53.7万 · 新
-22. [AG俱乐部也该为选手直播内容把关](https://s.weibo.com/weibo?q=%23AG%E4%BF%B1%E4%B9%90%E9%83%A8%E4%B9%9F%E8%AF%A5%E4%B8%BA%E9%80%89%E6%89%8B%E7%9B%B4%E6%92%AD%E5%86%85%E5%AE%B9%E6%8A%8A%E5%85%B3%23) — 53.6万
-23. [王楚然美甲掉进厕所](https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%BE%8E%E7%94%B2%E6%8E%89%E8%BF%9B%E5%8E%95%E6%89%80) — 53.5万 · 新
-24. [宫百万](https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87) — 53.4万 · 热
-25. [关晓彤星光大赏坐第二排](https://s.weibo.com/weibo?q=%E5%85%B3%E6%99%93%E5%BD%A4%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%9D%90%E7%AC%AC%E4%BA%8C%E6%8E%92) — 53.4万 · 新
-26. [年轻人发朋友圈幸福者退让](https://s.weibo.com/weibo?q=%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%B9%B8%E7%A6%8F%E8%80%85%E9%80%80%E8%AE%A9) — 53.3万 · 新
-27. [星光大赏](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F) — 53.2万 · 新
-28. [宫百万主人连夜回国](https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E4%B8%BB%E4%BA%BA%E8%BF%9E%E5%A4%9C%E5%9B%9E%E5%9B%BD) — 53.1万 · 新
-29. [曝许飞被加拿大开发商告了](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E8%AE%B8%E9%A3%9E%E8%A2%AB%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%BC%80%E5%8F%91%E5%95%86%E5%91%8A%E4%BA%86%23) — 53万 · 热
-30. [魅族前高管称烧Token能写出鸿蒙系统](https://s.weibo.com/weibo?q=%23%E9%AD%85%E6%97%8F%E5%89%8D%E9%AB%98%E7%AE%A1%E7%A7%B0%E7%83%A7Token%E8%83%BD%E5%86%99%E5%87%BA%E9%B8%BF%E8%92%99%E7%B3%BB%E7%BB%9F%23) — 52.9万
-31. [宫百万住所内其他野生动物未被带走](https://s.weibo.com/weibo?q=%23%E5%AE%AB%E7%99%BE%E4%B8%87%E4%BD%8F%E6%89%80%E5%86%85%E5%85%B6%E4%BB%96%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E6%9C%AA%E8%A2%AB%E5%B8%A6%E8%B5%B0%23) — 52.9万
-32. [新聊斋和丑狐哪个更像聊斋](https://s.weibo.com/weibo?q=%23%E6%96%B0%E8%81%8A%E6%96%8B%E5%92%8C%E4%B8%91%E7%8B%90%E5%93%AA%E4%B8%AA%E6%9B%B4%E5%83%8F%E8%81%8A%E6%96%8B%23) — 52.8万 · 新
-33. [脆皮捏捏海外订单排到一个月后](https://s.weibo.com/weibo?q=%23%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E6%B5%B7%E5%A4%96%E8%AE%A2%E5%8D%95%E6%8E%92%E5%88%B0%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%8E%23) — 52.7万 · 新
-34. [王楚然不吃了裙子有点勒](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%8D%E5%90%83%E4%BA%86%E8%A3%99%E5%AD%90%E6%9C%89%E7%82%B9%E5%8B%92%23) — 52.6万 · 热
-35. [田曦薇第二套也太带劲儿了](https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E7%AC%AC%E4%BA%8C%E5%A5%97%E4%B9%9F%E5%A4%AA%E5%B8%A6%E5%8A%B2%E5%84%BF%E4%BA%86) — 52.5万 · 热
-36. [章莹颖父亲自责同意女儿出去](https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%88%B6%E4%BA%B2%E8%87%AA%E8%B4%A3%E5%90%8C%E6%84%8F%E5%A5%B3%E5%84%BF%E5%87%BA%E5%8E%BB%23) — 52.5万 · 新
-37. [爱洗澡听歌的人天塌了](https://s.weibo.com/weibo?q=%E7%88%B1%E6%B4%97%E6%BE%A1%E5%90%AC%E6%AD%8C%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86) — 52.4万
-38. [鞠婧祎和陈都灵牵手](https://s.weibo.com/weibo?q=%23%E9%9E%A0%E5%A9%A7%E7%A5%8E%E5%92%8C%E9%99%88%E9%83%BD%E7%81%B5%E7%89%B5%E6%89%8B%23) — 52.3万 · 新
-39. [中国不打第一枪也绝不让日本打第二枪](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%B8%8D%E6%89%93%E7%AC%AC%E4%B8%80%E6%9E%AA%E4%B9%9F%E7%BB%9D%E4%B8%8D%E8%AE%A9%E6%97%A5%E6%9C%AC%E6%89%93%E7%AC%AC%E4%BA%8C%E6%9E%AA%23) — 44.4万 · 新
-40. [宫百万案反转基辅警方刑事立案](https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E6%A1%88%E5%8F%8D%E8%BD%AC%E5%9F%BA%E8%BE%85%E8%AD%A6%E6%96%B9%E5%88%91%E4%BA%8B%E7%AB%8B%E6%A1%88) — 43.8万
-41. [中央农村工作会议三大信号](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%B8%89%E5%A4%A7%E4%BF%A1%E5%8F%B7%23) — 43.3万
-42. [领域 青稚](https://s.weibo.com/weibo?q=%E9%A2%86%E5%9F%9F+%E9%9D%92%E7%A8%9A) — 43.2万 · 新
-43. [刘德华14岁女儿气质酷似妈妈朱丽蒨](https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E14%E5%B2%81%E5%A5%B3%E5%84%BF%E6%B0%94%E8%B4%A8%E9%85%B7%E4%BC%BC%E5%A6%88%E5%A6%88%E6%9C%B1%E4%B8%BD%E8%92%A8%23) — 42.7万 · 热
-44. [网红白虎宫百万被救后现状曝光](https://s.weibo.com/weibo?q=%23%E7%BD%91%E7%BA%A2%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E8%A2%AB%E6%95%91%E5%90%8E%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23) — 42.6万
-45. [许飞 任程程](https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E+%E4%BB%BB%E7%A8%8B%E7%A8%8B) — 42.4万 · 新
-46. [共享单车五个创始人现状令人唏嘘](https://s.weibo.com/weibo?q=%23%E5%85%B1%E4%BA%AB%E5%8D%95%E8%BD%A6%E4%BA%94%E4%B8%AA%E5%88%9B%E5%A7%8B%E4%BA%BA%E7%8E%B0%E7%8A%B6%E4%BB%A4%E4%BA%BA%E5%94%8F%E5%98%98%23) — 41.6万 · 新
-47. [成都大批市民在一拱桥下挖铜钱](https://s.weibo.com/weibo?q=%23%E6%88%90%E9%83%BD%E5%A4%A7%E6%89%B9%E5%B8%82%E6%B0%91%E5%9C%A8%E4%B8%80%E6%8B%B1%E6%A1%A5%E4%B8%8B%E6%8C%96%E9%93%9C%E9%92%B1%23) — 41.4万 · 新
-48. [美瞳怎么突然这么便宜了](https://s.weibo.com/weibo?q=%E7%BE%8E%E7%9E%B3%E6%80%8E%E4%B9%88%E7%AA%81%E7%84%B6%E8%BF%99%E4%B9%88%E4%BE%BF%E5%AE%9C%E4%BA%86) — 40.9万 · 新
-49. [吃400海底捞妈妈让交500房租](https://s.weibo.com/weibo?q=%E5%90%83400%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%A6%88%E5%A6%88%E8%AE%A9%E4%BA%A4500%E6%88%BF%E7%A7%9F) — 40.7万
-50. [日本人做的中日对比图中国多笑脸](https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%81%9A%E7%9A%84%E4%B8%AD%E6%97%A5%E5%AF%B9%E6%AF%94%E5%9B%BE%E4%B8%AD%E5%9B%BD%E5%A4%9A%E7%AC%91%E8%84%B8) — 40.1万 · 新
+1. [佘诗曼母亲去世](https://s.weibo.com/weibo?q=%23%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96%23) — 144.1万 · 新
+2. [PEL 领域](https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F) — 108.1万 · 新
+3. [我国能源家底更加殷实](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%B6%E5%BA%95%E6%9B%B4%E5%8A%A0%E6%AE%B7%E5%AE%9E%23) — 100.7万
+4. [2026星光大赏VIP之星](https://s.weibo.com/weibo?q=2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8FVIP%E4%B9%8B%E6%98%9F) — 94万 · 新
+5. [十日终焉](https://s.weibo.com/weibo?q=%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89) — 93.9万 · 新
+6. [花3万多装的楼梯像满地掉头发](https://s.weibo.com/weibo?q=%E8%8A%B13%E4%B8%87%E5%A4%9A%E8%A3%85%E7%9A%84%E6%A5%BC%E6%A2%AF%E5%83%8F%E6%BB%A1%E5%9C%B0%E6%8E%89%E5%A4%B4%E5%8F%91) — 93.7万 · 新
+7. [星光大赏](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F) — 93.3万 · 盛典
+8. [吴小姐韩代发文](https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E5%8F%91%E6%96%87%23) — 93.2万
+9. [特朗普夫人发G20合影高市只露头发](https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E4%BA%BA%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91%23) — 92.8万
+10. [张凌赫绷不住了](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86%23) — 92.7万 · 新
+11. [沈腾黄景瑜知道自己闯祸了吗](https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E9%97%AF%E7%A5%B8%E4%BA%86%E5%90%97) — 92.3万 · 新
+12. [87版红楼梦晴雯扮演者去世](https://s.weibo.com/weibo?q=%2387%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96%23) — 92.3万 · 新
+13. [林允摔倒台下艺人的反应](https://s.weibo.com/weibo?q=%23%E6%9E%97%E5%85%81%E6%91%94%E5%80%92%E5%8F%B0%E4%B8%8B%E8%89%BA%E4%BA%BA%E7%9A%84%E5%8F%8D%E5%BA%94%23) — 84.8万 · 热
+14. [花稚](https://s.weibo.com/weibo?q=%E8%8A%B1%E7%A8%9A) — 66.2万 · 新
+15. [考研](https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94) — 64.9万 · 新
+16. [曼联](https://s.weibo.com/weibo?q=%E6%9B%BC%E8%81%94) — 63.9万 · 新
+17. [把试管婴儿当缺陷非蠢即坏](https://s.weibo.com/weibo?q=%23%E6%8A%8A%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E5%BD%93%E7%BC%BA%E9%99%B7%E9%9D%9E%E8%A0%A2%E5%8D%B3%E5%9D%8F%23) — 62.5万
+18. [鞠婧祎孙千聊天孟子义在旁边嘟嘴](https://s.weibo.com/weibo?q=%23%E9%9E%A0%E5%A9%A7%E7%A5%8E%E5%AD%99%E5%8D%83%E8%81%8A%E5%A4%A9%E5%AD%9F%E5%AD%90%E4%B9%89%E5%9C%A8%E6%97%81%E8%BE%B9%E5%98%9F%E5%98%B4%23) — 60.9万 · 新
+19. [一份网约车订单被转4手抽成超35%](https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%BB%BD%E7%BD%91%E7%BA%A6%E8%BD%A6%E8%AE%A2%E5%8D%95%E8%A2%AB%E8%BD%AC4%E6%89%8B%E6%8A%BD%E6%88%90%E8%B6%8535%25%23) — 60.2万 · 新
+20. [Anthropic引众怒](https://s.weibo.com/weibo?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23) — 59.4万 · 新
+21. [AG领域道歉](https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E9%81%93%E6%AD%89%23) — 58.2万
+22. [黄景瑜沈腾看见林一的反应](https://s.weibo.com/weibo?q=%23%E9%BB%84%E6%99%AF%E7%91%9C%E6%B2%88%E8%85%BE%E7%9C%8B%E8%A7%81%E6%9E%97%E4%B8%80%E7%9A%84%E5%8F%8D%E5%BA%94%23) — 56.9万 · 新
+23. [田曦薇 星光演员](https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87+%E6%98%9F%E5%85%89%E6%BC%94%E5%91%98) — 50.3万 · 盛典
+24. [宗馥莉单飞推新品牌目标300亿](https://s.weibo.com/weibo?q=%E5%AE%97%E9%A6%A5%E8%8E%89%E5%8D%95%E9%A3%9E%E6%8E%A8%E6%96%B0%E5%93%81%E7%89%8C%E7%9B%AE%E6%A0%87300%E4%BA%BF) — 50.2万
+25. [AG领域被禁赛](https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E8%A2%AB%E7%A6%81%E8%B5%9B%23) — 50.2万
+26. [章莹颖父亲透露凶手家到处都是血](https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%88%B6%E4%BA%B2%E9%80%8F%E9%9C%B2%E5%87%B6%E6%89%8B%E5%AE%B6%E5%88%B0%E5%A4%84%E9%83%BD%E6%98%AF%E8%A1%80%23) — 46.2万
+27. [伞稚](https://s.weibo.com/weibo?q=%E4%BC%9E%E7%A8%9A) — 45.5万 · 新
+28. [宫百万](https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87) — 45万
+29. [女子租房燃气爆炸离世家属索赔被拒](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E7%A7%9F%E6%88%BF%E7%87%83%E6%B0%94%E7%88%86%E7%82%B8%E7%A6%BB%E4%B8%96%E5%AE%B6%E5%B1%9E%E7%B4%A2%E8%B5%94%E8%A2%AB%E6%8B%92%23) — 44.1万 · 新
+30. [黑龙江省纪委监委已对5人采取留置措施](https://s.weibo.com/weibo?q=%23%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E7%BA%AA%E5%A7%94%E7%9B%91%E5%A7%94%E5%B7%B2%E5%AF%B95%E4%BA%BA%E9%87%87%E5%8F%96%E7%95%99%E7%BD%AE%E6%8E%AA%E6%96%BD%23) — 43.6万
+31. [AG领域强硬回应念ID](https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E5%BC%BA%E7%A1%AC%E5%9B%9E%E5%BA%94%E5%BF%B5ID) — 43万 · 新
+32. [领域粉丝群回应](https://s.weibo.com/weibo?q=%23%E9%A2%86%E5%9F%9F%E7%B2%89%E4%B8%9D%E7%BE%A4%E5%9B%9E%E5%BA%94%23) — 41.5万
+33. [白小纯进组了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BF%9B%E7%BB%84%E4%BA%86%23) — 33.2万
+34. [关晓彤星光大赏坐第二排](https://s.weibo.com/weibo?q=%E5%85%B3%E6%99%93%E5%BD%A4%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%9D%90%E7%AC%AC%E4%BA%8C%E6%8E%92) — 25.7万 · 盛典
+35. [谁让王楚然林一唱歌的](https://s.weibo.com/weibo?q=%23%E8%B0%81%E8%AE%A9%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%9E%97%E4%B8%80%E5%94%B1%E6%AD%8C%E7%9A%84%23) — 24.4万 · 新
+36. [纯稚](https://s.weibo.com/weibo?q=%E7%BA%AF%E7%A8%9A) — 21.6万
+37. [伤腰特别狠的姿势 很多人每天都在做](https://s.weibo.com/weibo?q=%E4%BC%A4%E8%85%B0%E7%89%B9%E5%88%AB%E7%8B%A0%E7%9A%84%E5%A7%BF%E5%8A%BF+%E5%BE%88%E5%A4%9A%E4%BA%BA%E6%AF%8F%E5%A4%A9%E9%83%BD%E5%9C%A8%E5%81%9A) — 20.9万
+38. [青稚战胜吒宝](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E6%88%98%E8%83%9C%E5%90%92%E5%AE%9D%23) — 20.4万
+39. [许飞不是第一次因为不结尾款被告](https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E4%B8%8D%E6%98%AF%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%A0%E4%B8%BA%E4%B8%8D%E7%BB%93%E5%B0%BE%E6%AC%BE%E8%A2%AB%E5%91%8A%23) — 18.8万 · 新
+40. [北京人 黑色羽绒服](https://s.weibo.com/weibo?q=%E5%8C%97%E4%BA%AC%E4%BA%BA+%E9%BB%91%E8%89%B2%E7%BE%BD%E7%BB%92%E6%9C%8D) — 18.6万
+41. [AG和平精英项目经理及领队被扣绩效](https://s.weibo.com/weibo?q=%23AG%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%E5%8F%8A%E9%A2%86%E9%98%9F%E8%A2%AB%E6%89%A3%E7%BB%A9%E6%95%88%23) — 17万
+42. [胡冰被查国家文物局表态](https://s.weibo.com/weibo?q=%23%E8%83%A1%E5%86%B0%E8%A2%AB%E6%9F%A5%E5%9B%BD%E5%AE%B6%E6%96%87%E7%89%A9%E5%B1%80%E8%A1%A8%E6%80%81%23) — 17万 · 新
+43. [律师谈AG领域被禁赛](https://s.weibo.com/weibo?q=%23%E5%BE%8B%E5%B8%88%E8%B0%88AG%E9%A2%86%E5%9F%9F%E8%A2%AB%E7%A6%81%E8%B5%9B%23) — 16.8万
+44. [白小纯客串告别信](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%AE%A2%E4%B8%B2%E5%91%8A%E5%88%AB%E4%BF%A1%23) — 16.8万 · 剧集
+45. [知识到不了的地方病毒也到不了](https://s.weibo.com/weibo?q=%E7%9F%A5%E8%AF%86%E5%88%B0%E4%B8%8D%E4%BA%86%E7%9A%84%E5%9C%B0%E6%96%B9%E7%97%85%E6%AF%92%E4%B9%9F%E5%88%B0%E4%B8%8D%E4%BA%86) — 16.7万 · 新
+46. [央视曝光吴小姐韩代物流造假](https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E7%89%A9%E6%B5%81%E9%80%A0%E5%81%87) — 16.6万
+47. [自闭症儿子偷玩手机看做饭修驴蹄](https://s.weibo.com/weibo?q=%23%E8%87%AA%E9%97%AD%E7%97%87%E5%84%BF%E5%AD%90%E5%81%B7%E7%8E%A9%E6%89%8B%E6%9C%BA%E7%9C%8B%E5%81%9A%E9%A5%AD%E4%BF%AE%E9%A9%B4%E8%B9%84%23) — 16.5万 · 新
+48. [今年汽车召回记录一百多个](https://s.weibo.com/weibo?q=%E4%BB%8A%E5%B9%B4%E6%B1%BD%E8%BD%A6%E5%8F%AC%E5%9B%9E%E8%AE%B0%E5%BD%95%E4%B8%80%E7%99%BE%E5%A4%9A%E4%B8%AA) — 16.4万
+49. [李楠 鸿蒙](https://s.weibo.com/weibo?q=%E6%9D%8E%E6%A5%A0+%E9%B8%BF%E8%92%99) — 16.4万
+50. [万斯演讲被打断后当众爆粗口](https://s.weibo.com/weibo?q=%23%E4%B8%87%E6%96%AF%E6%BC%94%E8%AE%B2%E8%A2%AB%E6%89%93%E6%96%AD%E5%90%8E%E5%BD%93%E4%BC%97%E7%88%86%E7%B2%97%E5%8F%A3%23) — 16.3万
 
 ### 抖音
 
-1. [AQ击败UR晋级启点赛](https://www.douyin.com/search/AQ%E5%87%BB%E8%B4%A5UR%E6%99%8B%E7%BA%A7%E5%90%AF%E7%82%B9%E8%B5%9B) — 1232.8万
-2. [考研数学结束](https://www.douyin.com/search/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E7%BB%93%E6%9D%9F) — 1228.9万
-3. [吴宜泽6:5希金斯晋级决赛](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD6:5%E5%B8%8C%E9%87%91%E6%96%AF%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 1205.2万
-4. [2027考研开考](https://www.douyin.com/search/2027%E8%80%83%E7%A0%94%E5%BC%80%E8%80%83) — 1204.4万
-5. [八国外长发表涉海湾局势联合声明](https://www.douyin.com/search/%E5%85%AB%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%91%E8%A1%A8%E6%B6%89%E6%B5%B7%E6%B9%BE%E5%B1%80%E5%8A%BF%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E) — 1191.6万
-6. [跨年烟花去哪看](https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E5%8E%BB%E5%93%AA%E7%9C%8B) — 1182.2万
-7. [弗拉格48分率独行侠大胜公牛](https://www.douyin.com/search/%E5%BC%97%E6%8B%89%E6%A0%BC48%E5%88%86%E7%8E%87%E7%8B%AC%E8%A1%8C%E4%BE%A0%E5%A4%A7%E8%83%9C%E5%85%AC%E7%89%9B) — 1179.8万
-8. [“冰雪热”解锁新玩法](https://www.douyin.com/search/%E2%80%9C%E5%86%B0%E9%9B%AA%E7%83%AD%E2%80%9D%E8%A7%A3%E9%94%81%E6%96%B0%E7%8E%A9%E6%B3%95) — 1170.4万
-9. [六张网培育经济新动能](https://www.douyin.com/search/%E5%85%AD%E5%BC%A0%E7%BD%91%E5%9F%B9%E8%82%B2%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD) — 1165.7万
-10. [农业强链激发乡村新活力](https://www.douyin.com/search/%E5%86%9C%E4%B8%9A%E5%BC%BA%E9%93%BE%E6%BF%80%E5%8F%91%E4%B9%A1%E6%9D%91%E6%96%B0%E6%B4%BB%E5%8A%9B) — 1152.3万
-11. [澳门回归祖国27周年](https://www.douyin.com/search/%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%92%E7%A5%96%E5%9B%BD27%E5%91%A8%E5%B9%B4) — 1147.2万
-12. [特朗普警告韩国不给钱就撤军](https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E8%AD%A6%E5%91%8A%E9%9F%A9%E5%9B%BD%E4%B8%8D%E7%BB%99%E9%92%B1%E5%B0%B1%E6%92%A4%E5%86%9B) — 1133.9万
-13. [全网沦陷雪中悍刀行](https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E6%B2%A6%E9%99%B7%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C) — 1133.8万
-14. [不小心拍出了人生街拍](https://www.douyin.com/search/%E4%B8%8D%E5%B0%8F%E5%BF%83%E6%8B%8D%E5%87%BA%E4%BA%86%E4%BA%BA%E7%94%9F%E8%A1%97%E6%8B%8D) — 1127.2万
-15. [2026最值得打卡的机位](https://www.douyin.com/search/2026%E6%9C%80%E5%80%BC%E5%BE%97%E6%89%93%E5%8D%A1%E7%9A%84%E6%9C%BA%E4%BD%8D) — 1118.4万
-16. [湖人114:106战胜掘金](https://www.douyin.com/search/%E6%B9%96%E4%BA%BA114:106%E6%88%98%E8%83%9C%E6%8E%98%E9%87%91) — 1061.8万
-17. [晴西湖雨西湖又见雪西湖](https://www.douyin.com/search/%E6%99%B4%E8%A5%BF%E6%B9%96%E9%9B%A8%E8%A5%BF%E6%B9%96%E5%8F%88%E8%A7%81%E9%9B%AA%E8%A5%BF%E6%B9%96) — 1056.7万
-18. [抖音非遗年终大赏来了](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%B9%B4%E7%BB%88%E5%A4%A7%E8%B5%8F%E6%9D%A5%E4%BA%86) — 1050.8万
-19. [有缘无份这结局我认](https://www.douyin.com/search/%E6%9C%89%E7%BC%98%E6%97%A0%E4%BB%BD%E8%BF%99%E7%BB%93%E5%B1%80%E6%88%91%E8%AE%A4) — 1050.1万
-20. [武动乾坤林动绝境反杀](https://www.douyin.com/search/%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%E6%9E%97%E5%8A%A8%E7%BB%9D%E5%A2%83%E5%8F%8D%E6%9D%80) — 953.1万
-21. [西湖初雪美成古风壁纸](https://www.douyin.com/search/%E8%A5%BF%E6%B9%96%E5%88%9D%E9%9B%AA%E7%BE%8E%E6%88%90%E5%8F%A4%E9%A3%8E%E5%A3%81%E7%BA%B8) — 951.1万
-22. [新年将至手势舞](https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E) — 944万
-23. [歌手伍佳丽病逝年仅40岁](https://www.douyin.com/search/%E6%AD%8C%E6%89%8B%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%97%85%E9%80%9D%E5%B9%B4%E4%BB%8540%E5%B2%81) — 939.6万
-24. [剑出鞘恩怨了谁笑](https://www.douyin.com/search/%E5%89%91%E5%87%BA%E9%9E%98%E6%81%A9%E6%80%A8%E4%BA%86%E8%B0%81%E7%AC%91) — 936.3万
-25. [60人涉宰销病猪被采取强制措施](https://www.douyin.com/search/60%E4%BA%BA%E6%B6%89%E5%AE%B0%E9%94%80%E7%97%85%E7%8C%AA%E8%A2%AB%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD) — 933.4万
-26. [虎与凤为何相聚在一面鼓上](https://www.douyin.com/search/%E8%99%8E%E4%B8%8E%E5%87%A4%E4%B8%BA%E4%BD%95%E7%9B%B8%E8%81%9A%E5%9C%A8%E4%B8%80%E9%9D%A2%E9%BC%93%E4%B8%8A) — 933.2万
-27. [特鲁索娃产后复出夺全俄冠军](https://www.douyin.com/search/%E7%89%B9%E9%B2%81%E7%B4%A2%E5%A8%83%E4%BA%A7%E5%90%8E%E5%A4%8D%E5%87%BA%E5%A4%BA%E5%85%A8%E4%BF%84%E5%86%A0%E5%86%9B) — 933.2万
-28. [中国选手提前包揽苏格兰赛冠亚军](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%80%89%E6%89%8B%E6%8F%90%E5%89%8D%E5%8C%85%E6%8F%BD%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B%E5%86%A0%E4%BA%9A%E5%86%9B) — 933万
-29. [哈兰德丁俊晖吴宜泽同框合影](https://www.douyin.com/search/%E5%93%88%E5%85%B0%E5%BE%B7%E4%B8%81%E4%BF%8A%E6%99%96%E5%90%B4%E5%AE%9C%E6%B3%BD%E5%90%8C%E6%A1%86%E5%90%88%E5%BD%B1) — 932.7万
-30. [曼城2:1赫尔城](https://www.douyin.com/search/%E6%9B%BC%E5%9F%8E2:1%E8%B5%AB%E5%B0%94%E5%9F%8E) — 932.1万
-31. [热敏纸经常摸会致癌吗](https://www.douyin.com/search/%E7%83%AD%E6%95%8F%E7%BA%B8%E7%BB%8F%E5%B8%B8%E6%91%B8%E4%BC%9A%E8%87%B4%E7%99%8C%E5%90%97) — 931.2万
-32. [2026南宁马拉松开跑](https://www.douyin.com/search/2026%E5%8D%97%E5%AE%81%E9%A9%AC%E6%8B%89%E6%9D%BE%E5%BC%80%E8%B7%91) — 929.9万
-33. [视力谣言辨一辨](https://www.douyin.com/search/%E8%A7%86%E5%8A%9B%E8%B0%A3%E8%A8%80%E8%BE%A8%E4%B8%80%E8%BE%A8) — 928.5万
-34. [刘德华香港演唱会直拍](https://www.douyin.com/search/%E5%88%98%E5%BE%B7%E5%8D%8E%E9%A6%99%E6%B8%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9B%B4%E6%8B%8D) — 924.4万
-35. [杭州初雪西湖开启抗雪防冻模式](https://www.douyin.com/search/%E6%9D%AD%E5%B7%9E%E5%88%9D%E9%9B%AA%E8%A5%BF%E6%B9%96%E5%BC%80%E5%90%AF%E6%8A%97%E9%9B%AA%E9%98%B2%E5%86%BB%E6%A8%A1%E5%BC%8F) — 921.4万
-36. [这届网友开始自己手搓春晚短片](https://www.douyin.com/search/%E8%BF%99%E5%B1%8A%E7%BD%91%E5%8F%8B%E5%BC%80%E5%A7%8B%E8%87%AA%E5%B7%B1%E6%89%8B%E6%90%93%E6%98%A5%E6%99%9A%E7%9F%AD%E7%89%87) — 920万
-37. [锐评考研英语一](https://www.douyin.com/search/%E9%94%90%E8%AF%84%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80) — 919.9万
-38. [永劫无间凡人修仙传联动](https://www.douyin.com/search/%E6%B0%B8%E5%8A%AB%E6%97%A0%E9%97%B4%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0%E8%81%94%E5%8A%A8) — 918.4万
-39. [文王为什么火了](https://www.douyin.com/search/%E6%96%87%E7%8E%8B%E4%B8%BA%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%86) — 916.3万
-40. [利物浦2:1战胜热刺](https://www.douyin.com/search/%E5%88%A9%E7%89%A9%E6%B5%A62:1%E6%88%98%E8%83%9C%E7%83%AD%E5%88%BA) — 914.5万
-41. [徐杰23分率广东胜北京控股](https://www.douyin.com/search/%E5%BE%90%E6%9D%B023%E5%88%86%E7%8E%87%E5%B9%BF%E4%B8%9C%E8%83%9C%E5%8C%97%E4%BA%AC%E6%8E%A7%E8%82%A1) — 914.4万
-42. [复联5细节越扒越有](https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E7%BB%86%E8%8A%82%E8%B6%8A%E6%89%92%E8%B6%8A%E6%9C%89) — 912.6万
-43. [一条视频了解复联5所有角色](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E4%BA%86%E8%A7%A3%E5%A4%8D%E8%81%945%E6%89%80%E6%9C%89%E8%A7%92%E8%89%B2) — 912.5万
-44. [当你的发丝微乱有阵风吹过](https://www.douyin.com/search/%E5%BD%93%E4%BD%A0%E7%9A%84%E5%8F%91%E4%B8%9D%E5%BE%AE%E4%B9%B1%E6%9C%89%E9%98%B5%E9%A3%8E%E5%90%B9%E8%BF%87) — 911万
-45. [王嘉尔合肥演唱会](https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E5%90%88%E8%82%A5%E6%BC%94%E5%94%B1%E4%BC%9A) — 904.2万
-46. [冬至最想吃的饺子belike](https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E6%9C%80%E6%83%B3%E5%90%83%E7%9A%84%E9%A5%BA%E5%AD%90belike) — 897.3万
-47. [同曦董事长质疑CBA裁判判罚](https://www.douyin.com/search/%E5%90%8C%E6%9B%A6%E8%91%A3%E4%BA%8B%E9%95%BF%E8%B4%A8%E7%96%91CBA%E8%A3%81%E5%88%A4%E5%88%A4%E7%BD%9A) — 887.2万
-48. [Yagami加冕劫杯单排总冠军](https://www.douyin.com/search/Yagami%E5%8A%A0%E5%86%95%E5%8A%AB%E6%9D%AF%E5%8D%95%E6%8E%92%E6%80%BB%E5%86%A0%E5%86%9B) — 882.6万
-49. [考研英语](https://www.douyin.com/search/%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD) — 879.8万
-50. [张水华莆田马拉松再夺冠](https://www.douyin.com/search/%E5%BC%A0%E6%B0%B4%E5%8D%8E%E8%8E%86%E7%94%B0%E9%A9%AC%E6%8B%89%E6%9D%BE%E5%86%8D%E5%A4%BA%E5%86%A0) — 872万
+1. [跨年烟花去哪看](https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E5%8E%BB%E5%93%AA%E7%9C%8B) — 1239.5万
+2. [冬至就爱这一口糯叽叽](https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E5%B0%B1%E7%88%B1%E8%BF%99%E4%B8%80%E5%8F%A3%E7%B3%AF%E5%8F%BD%E5%8F%BD) — 1233.6万
+3. [六张网培育经济新动能](https://www.douyin.com/search/%E5%85%AD%E5%BC%A0%E7%BD%91%E5%9F%B9%E8%82%B2%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD) — 1133.6万
+4. [沙超杯利雅得胜利vs拉斯永恒](https://www.douyin.com/search/%E6%B2%99%E8%B6%85%E6%9D%AF%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A9vs%E6%8B%89%E6%96%AF%E6%B0%B8%E6%81%92) — 1110.7万
+5. [考研数学结束](https://www.douyin.com/search/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E7%BB%93%E6%9D%9F) — 1045.2万
+6. [不小心拍出了人生街拍](https://www.douyin.com/search/%E4%B8%8D%E5%B0%8F%E5%BF%83%E6%8B%8D%E5%87%BA%E4%BA%86%E4%BA%BA%E7%94%9F%E8%A1%97%E6%8B%8D) — 1040.8万
+7. [江寻千学习竹海飞人](https://www.douyin.com/search/%E6%B1%9F%E5%AF%BB%E5%8D%83%E5%AD%A6%E4%B9%A0%E7%AB%B9%E6%B5%B7%E9%A3%9E%E4%BA%BA) — 929.2万
+8. [全网沦陷雪中悍刀行](https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E6%B2%A6%E9%99%B7%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C) — 929万
+9. [这届网友开始自己手搓春晚短片](https://www.douyin.com/search/%E8%BF%99%E5%B1%8A%E7%BD%91%E5%8F%8B%E5%BC%80%E5%A7%8B%E8%87%AA%E5%B7%B1%E6%89%8B%E6%90%93%E6%98%A5%E6%99%9A%E7%9F%AD%E7%89%87) — 929万
+10. [湖远行挑战南极大陆骑行探险](https://www.douyin.com/search/%E6%B9%96%E8%BF%9C%E8%A1%8C%E6%8C%91%E6%88%98%E5%8D%97%E6%9E%81%E5%A4%A7%E9%99%86%E9%AA%91%E8%A1%8C%E6%8E%A2%E9%99%A9) — 924万
+11. [抖音非遗年终大赏来了](https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%B9%B4%E7%BB%88%E5%A4%A7%E8%B5%8F%E6%9D%A5%E4%BA%86) — 923.1万
+12. [冬至最想吃的饺子belike](https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E6%9C%80%E6%83%B3%E5%90%83%E7%9A%84%E9%A5%BA%E5%AD%90belike) — 922.2万
+13. [火影妖怪自来也PV及初爆料](https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%A6%96%E6%80%AA%E8%87%AA%E6%9D%A5%E4%B9%9FPV%E5%8F%8A%E5%88%9D%E7%88%86%E6%96%99) — 917.6万
+14. [视力谣言辨一辨](https://www.douyin.com/search/%E8%A7%86%E5%8A%9B%E8%B0%A3%E8%A8%80%E8%BE%A8%E4%B8%80%E8%BE%A8) — 916.7万
+15. [60人涉宰销病猪被采取强制措施](https://www.douyin.com/search/60%E4%BA%BA%E6%B6%89%E5%AE%B0%E9%94%80%E7%97%85%E7%8C%AA%E8%A2%AB%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD) — 914.8万
+16. [抖王杯S3正赛开打](https://www.douyin.com/search/%E6%8A%96%E7%8E%8B%E6%9D%AFS3%E6%AD%A3%E8%B5%9B%E5%BC%80%E6%89%93) — 911.6万
+17. [歌手伍佳丽病逝年仅40岁](https://www.douyin.com/search/%E6%AD%8C%E6%89%8B%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%97%85%E9%80%9D%E5%B9%B4%E4%BB%8540%E5%B2%81) — 909.7万
+18. [刘德华香港演唱会直拍](https://www.douyin.com/search/%E5%88%98%E5%BE%B7%E5%8D%8E%E9%A6%99%E6%B8%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9B%B4%E6%8B%8D) — 898.4万
+19. [新年将至手势舞](https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E) — 897.6万
+20. [一条视频了解复联5所有角色](https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E8%A7%86%E9%A2%91%E4%BA%86%E8%A7%A3%E5%A4%8D%E8%81%945%E6%89%80%E6%9C%89%E8%A7%92%E8%89%B2) — 895万
+21. [文王雨中再玩街拍改签梗](https://www.douyin.com/search/%E6%96%87%E7%8E%8B%E9%9B%A8%E4%B8%AD%E5%86%8D%E7%8E%A9%E8%A1%97%E6%8B%8D%E6%94%B9%E7%AD%BE%E6%A2%97) — 881.6万
+22. [m0NESY官宣入驻抖音](https://www.douyin.com/search/m0NESY%E5%AE%98%E5%AE%A3%E5%85%A5%E9%A9%BB%E6%8A%96%E9%9F%B3) — 875.4万
+23. [今年考研数学难吗](https://www.douyin.com/search/%E4%BB%8A%E5%B9%B4%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E9%9A%BE%E5%90%97) — 862.9万
+24. [中国选手提前包揽苏格兰赛冠亚军](https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%80%89%E6%89%8B%E6%8F%90%E5%89%8D%E5%8C%85%E6%8F%BD%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B%E5%86%A0%E4%BA%9A%E5%86%9B) — 855.8万
+25. [虞书欣低饱和色系裙子完全公主](https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%BD%8E%E9%A5%B1%E5%92%8C%E8%89%B2%E7%B3%BB%E8%A3%99%E5%AD%90%E5%AE%8C%E5%85%A8%E5%85%AC%E4%B8%BB) — 855.2万
+26. [心诉方蕙指认男友是帮凶](https://www.douyin.com/search/%E5%BF%83%E8%AF%89%E6%96%B9%E8%95%99%E6%8C%87%E8%AE%A4%E7%94%B7%E5%8F%8B%E6%98%AF%E5%B8%AE%E5%87%B6) — 851.9万
+27. [周佑凌徐绿杨星光大赏超甜售后](https://www.douyin.com/search/%E5%91%A8%E4%BD%91%E5%87%8C%E5%BE%90%E7%BB%BF%E6%9D%A8%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E8%B6%85%E7%94%9C%E5%94%AE%E5%90%8E) — 835.6万
+28. [一口麻辣面爱上沈阳烟火气](https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E9%BA%BB%E8%BE%A3%E9%9D%A2%E7%88%B1%E4%B8%8A%E6%B2%88%E9%98%B3%E7%83%9F%E7%81%AB%E6%B0%94) — 817.6万
+29. [星光大赏内场](https://www.douyin.com/search/%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%86%85%E5%9C%BA) — 811.9万
+30. [新聊斋就这样纯恨变纯爱](https://www.douyin.com/search/%E6%96%B0%E8%81%8A%E6%96%8B%E5%B0%B1%E8%BF%99%E6%A0%B7%E7%BA%AF%E6%81%A8%E5%8F%98%E7%BA%AF%E7%88%B1) — 788.5万
+31. [张凌赫田曦薇走红毯好养眼](https://www.douyin.com/search/%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%94%B0%E6%9B%A6%E8%96%87%E8%B5%B0%E7%BA%A2%E6%AF%AF%E5%A5%BD%E5%85%BB%E7%9C%BC) — 783万
+32. [古有望梅止渴今有望煤取暖](https://www.douyin.com/search/%E5%8F%A4%E6%9C%89%E6%9C%9B%E6%A2%85%E6%AD%A2%E6%B8%B4%E4%BB%8A%E6%9C%89%E6%9C%9B%E7%85%A4%E5%8F%96%E6%9A%96) — 782.8万
+33. [吴宜泽6:5希金斯晋级决赛](https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD6:5%E5%B8%8C%E9%87%91%E6%96%AF%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B) — 782.3万
+34. [水手服配高跟鞋穿搭](https://www.douyin.com/search/%E6%B0%B4%E6%89%8B%E6%9C%8D%E9%85%8D%E9%AB%98%E8%B7%9F%E9%9E%8B%E7%A9%BF%E6%90%AD) — 780.7万
+35. [星光大赏男明星红毯妆造](https://www.douyin.com/search/%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E7%94%B7%E6%98%8E%E6%98%9F%E7%BA%A2%E6%AF%AF%E5%A6%86%E9%80%A0) — 779.4万
+36. [复联5细节越扒越有](https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E7%BB%86%E8%8A%82%E8%B6%8A%E6%89%92%E8%B6%8A%E6%9C%89) — 775.8万
+37. [红人新年战袍穿搭](https://www.douyin.com/search/%E7%BA%A2%E4%BA%BA%E6%96%B0%E5%B9%B4%E6%88%98%E8%A2%8D%E7%A9%BF%E6%90%AD) — 775.1万
+38. [王小羽vs羽毛球机器人](https://www.douyin.com/search/%E7%8E%8B%E5%B0%8F%E7%BE%BDvs%E7%BE%BD%E6%AF%9B%E7%90%83%E6%9C%BA%E5%99%A8%E4%BA%BA) — 775万
+39. [晴西湖雨西湖又见雪西湖](https://www.douyin.com/search/%E6%99%B4%E8%A5%BF%E6%B9%96%E9%9B%A8%E8%A5%BF%E6%B9%96%E5%8F%88%E8%A7%81%E9%9B%AA%E8%A5%BF%E6%B9%96) — 774.7万
+40. [雪花多舍不得冬天](https://www.douyin.com/search/%E9%9B%AA%E8%8A%B1%E5%A4%9A%E8%88%8D%E4%B8%8D%E5%BE%97%E5%86%AC%E5%A4%A9) — 774.1万
+41. [原来这才是真正的冷帽戴法啊](https://www.douyin.com/search/%E5%8E%9F%E6%9D%A5%E8%BF%99%E6%89%8D%E6%98%AF%E7%9C%9F%E6%AD%A3%E7%9A%84%E5%86%B7%E5%B8%BD%E6%88%B4%E6%B3%95%E5%95%8A) — 774.1万
+42. [姜月初大结果从年初拿到年末](https://www.douyin.com/search/%E5%A7%9C%E6%9C%88%E5%88%9D%E5%A4%A7%E7%BB%93%E6%9E%9C%E4%BB%8E%E5%B9%B4%E5%88%9D%E6%8B%BF%E5%88%B0%E5%B9%B4%E6%9C%AB) — 773.6万
+43. [武动乾坤林动绝境反杀](https://www.douyin.com/search/%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%E6%9E%97%E5%8A%A8%E7%BB%9D%E5%A2%83%E5%8F%8D%E6%9D%80) — 773.6万
+44. [烽火夸雪中动画做得好](https://www.douyin.com/search/%E7%83%BD%E7%81%AB%E5%A4%B8%E9%9B%AA%E4%B8%AD%E5%8A%A8%E7%94%BB%E5%81%9A%E5%BE%97%E5%A5%BD) — 773.4万
+45. [雪中悍刀行动画世子归来](https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E4%B8%96%E5%AD%90%E5%BD%92%E6%9D%A5) — 772.8万
+46. [北京首钢94:84击败辽宁本钢](https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A294:84%E5%87%BB%E8%B4%A5%E8%BE%BD%E5%AE%81%E6%9C%AC%E9%92%A2) — 772.8万
+47. [雪中徐家军全员硬骨头](https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E5%BE%90%E5%AE%B6%E5%86%9B%E5%85%A8%E5%91%98%E7%A1%AC%E9%AA%A8%E5%A4%B4) — 772.7万
+48. [王嘉尔合肥演唱会](https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E5%90%88%E8%82%A5%E6%BC%94%E5%94%B1%E4%BC%9A) — 772.5万
 
 ### 小红书
 
@@ -143,7 +141,7 @@
 19. [碎钻美甲指尖藏着细碎星光](https://www.xiaohongshu.com/search_result?keyword=%E7%A2%8E%E9%92%BB%E7%BE%8E%E7%94%B2%E6%8C%87%E5%B0%96%E8%97%8F%E7%9D%80%E7%BB%86%E7%A2%8E%E6%98%9F%E5%85%89) — 184.5万
 20. [我来当旅行中的颜色猎手](https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%9D%A5%E5%BD%93%E6%97%85%E8%A1%8C%E4%B8%AD%E7%9A%84%E9%A2%9C%E8%89%B2%E7%8C%8E%E6%89%8B) — 175.7万 · 热
 
-[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-20.md)
+[完整快照](data/latest-hourly.json) · [今日归档](archives/2026-12-21.md)
 <!-- END HOTSEARCH -->
 
 ## 特性
