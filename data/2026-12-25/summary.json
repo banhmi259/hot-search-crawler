@@ -2,12 +2,329 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-25T05:35:12.825643531+08:00",
+  "updated_at": "2026-12-25T09:52:02.693437002+08:00",
   "boards": [
     {
       "platform": "weibo",
       "name": "微博",
       "items": [
+        {
+          "title": "七旬老人贷款买880万保险无力续保",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%83%E6%97%AC%E8%80%81%E4%BA%BA%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E4%BF%9D%E9%99%A9%E6%97%A0%E5%8A%9B%E7%BB%AD%E4%BF%9D%23",
+          "hot": 1152474,
+          "tag": "热",
+          "best_rank": 1,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "美国孕妇吸毒后身体歪曲似丧尸",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8%23",
+          "hot": 843001,
+          "tag": "热",
+          "best_rank": 2,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "2026年这些纪录被刷新",
+          "url": "https://s.weibo.com/weibo?q=%232026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0%23",
+          "hot": 635814,
+          "best_rank": 3,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "王楚然星光大赏邀请函就是午餐肉",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%82%80%E8%AF%B7%E5%87%BD%E5%B0%B1%E6%98%AF%E5%8D%88%E9%A4%90%E8%82%89%23",
+          "hot": 624896,
+          "tag": "热",
+          "best_rank": 4,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "PEL补偿方案",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88%23",
+          "hot": 465628,
+          "best_rank": 5,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "你跟你老公也没血脉关系",
+          "url": "https://s.weibo.com/weibo?q=%E4%BD%A0%E8%B7%9F%E4%BD%A0%E8%80%81%E5%85%AC%E4%B9%9F%E6%B2%A1%E8%A1%80%E8%84%89%E5%85%B3%E7%B3%BB",
+          "hot": 464882,
+          "tag": "热",
+          "best_rank": 6,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "卫健局介入15岁少年做CT摔落后身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23",
+          "hot": 462583,
+          "tag": "热",
+          "best_rank": 7,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "酒局吃一半叫你去千万别去",
+          "url": "https://s.weibo.com/weibo?q=%E9%85%92%E5%B1%80%E5%90%83%E4%B8%80%E5%8D%8A%E5%8F%AB%E4%BD%A0%E5%8E%BB%E5%8D%83%E4%B8%87%E5%88%AB%E5%8E%BB",
+          "hot": 459357,
+          "tag": "新",
+          "best_rank": 8,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "易立竞 青稚",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%93%E7%AB%8B%E7%AB%9E+%E9%9D%92%E7%A8%9A",
+          "hot": 369384,
+          "tag": "综艺",
+          "best_rank": 9,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "年终奖10万到账",
+          "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87%E5%88%B0%E8%B4%A6",
+          "hot": 338353,
+          "tag": "新",
+          "best_rank": 10,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "村支书被举报出轨生子当地连夜通报",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E5%AD%90%E5%BD%93%E5%9C%B0%E8%BF%9E%E5%A4%9C%E9%80%9A%E6%8A%A5%23",
+          "hot": 336716,
+          "tag": "新",
+          "best_rank": 11,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "金晨团队让她不要再提节目了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86%23",
+          "hot": 334879,
+          "tag": "热",
+          "best_rank": 6,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "华为供应商被虐到崩溃",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E4%BE%9B%E5%BA%94%E5%95%86%E8%A2%AB%E8%99%90%E5%88%B0%E5%B4%A9%E6%BA%83",
+          "hot": 333614,
+          "tag": "新",
+          "best_rank": 13,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "王楚然无妄之灾",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%97%A0%E5%A6%84%E4%B9%8B%E7%81%BE",
+          "hot": 331238,
+          "best_rank": 14,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "李乃文方回应言论争议",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E4%B9%83%E6%96%87%E6%96%B9%E5%9B%9E%E5%BA%94%E8%A8%80%E8%AE%BA%E4%BA%89%E8%AE%AE%23",
+          "hot": 330343,
+          "best_rank": 15,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "山姆取暖神器卖爆了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86%E5%8F%96%E6%9A%96%E7%A5%9E%E5%99%A8%E5%8D%96%E7%88%86%E4%BA%86%23",
+          "hot": 328051,
+          "tag": "新",
+          "best_rank": 16,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "金晨说现在综艺不如从前纯粹",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E8%AF%B4%E7%8E%B0%E5%9C%A8%E7%BB%BC%E8%89%BA%E4%B8%8D%E5%A6%82%E4%BB%8E%E5%89%8D%E7%BA%AF%E7%B2%B9%23",
+          "hot": 326365,
+          "tag": "热",
+          "best_rank": 17,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "村支书婚内出轨起诉抚养3非婚生子女",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E5%A9%9A%E5%86%85%E5%87%BA%E8%BD%A8%E8%B5%B7%E8%AF%89%E6%8A%9A%E5%85%BB3%E9%9D%9E%E5%A9%9A%E7%94%9F%E5%AD%90%E5%A5%B3%23",
+          "hot": 325591,
+          "best_rank": 18,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "张萌不认识王菲",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E4%B8%8D%E8%AE%A4%E8%AF%86%E7%8E%8B%E8%8F%B2%23",
+          "hot": 213827,
+          "tag": "新",
+          "best_rank": 19,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "吴永辉将离开字节跳动",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E6%B0%B8%E8%BE%89%E5%B0%86%E7%A6%BB%E5%BC%80%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%23",
+          "hot": 213719,
+          "best_rank": 10,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "沈腾马丽听到热巴杨超越名字的反应",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E9%A9%AC%E4%B8%BD%E5%90%AC%E5%88%B0%E7%83%AD%E5%B7%B4%E6%9D%A8%E8%B6%85%E8%B6%8A%E5%90%8D%E5%AD%97%E7%9A%84%E5%8F%8D%E5%BA%94%23",
+          "hot": 213409,
+          "tag": "新",
+          "best_rank": 21,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "22岁女生痛经连吃6年布洛芬肾坏了",
+          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86%23",
+          "hot": 212943,
+          "best_rank": 22,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "女员工转正怀孕个体户承担高额社保",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%91%98%E5%B7%A5%E8%BD%AC%E6%AD%A3%E6%80%80%E5%AD%95%E4%B8%AA%E4%BD%93%E6%88%B7%E6%89%BF%E6%8B%85%E9%AB%98%E9%A2%9D%E7%A4%BE%E4%BF%9D",
+          "hot": 212453,
+          "best_rank": 15,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "国家发改委等七部门发文",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E5%8F%91%E6%94%B9%E5%A7%94%E7%AD%89%E4%B8%83%E9%83%A8%E9%97%A8%E5%8F%91%E6%96%87%23",
+          "hot": 212318,
+          "best_rank": 24,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "圣诞节",
+          "url": "https://s.weibo.com/weibo?q=%E5%9C%A3%E8%AF%9E%E8%8A%82",
+          "hot": 211835,
+          "tag": "新",
+          "best_rank": 25,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "27岁未婚养姐姐孤女被说不好嫁",
+          "url": "https://s.weibo.com/weibo?q=27%E5%B2%81%E6%9C%AA%E5%A9%9A%E5%85%BB%E5%A7%90%E5%A7%90%E5%AD%A4%E5%A5%B3%E8%A2%AB%E8%AF%B4%E4%B8%8D%E5%A5%BD%E5%AB%81",
+          "hot": 211503,
+          "best_rank": 26,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "金靖谈多位艺人",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%9D%96%E8%B0%88%E5%A4%9A%E4%BD%8D%E8%89%BA%E4%BA%BA%23",
+          "hot": 211226,
+          "tag": "新",
+          "best_rank": 27,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "南方同事嫌羽绒服太长非要穿棉服",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E6%96%B9%E5%90%8C%E4%BA%8B%E5%AB%8C%E7%BE%BD%E7%BB%92%E6%9C%8D%E5%A4%AA%E9%95%BF%E9%9D%9E%E8%A6%81%E7%A9%BF%E6%A3%89%E6%9C%8D",
+          "hot": 210860,
+          "best_rank": 28,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "难怪女明星无论多瘦脸都是饱满的",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9A%BE%E6%80%AA%E5%A5%B3%E6%98%8E%E6%98%9F%E6%97%A0%E8%AE%BA%E5%A4%9A%E7%98%A6%E8%84%B8%E9%83%BD%E6%98%AF%E9%A5%B1%E6%BB%A1%E7%9A%84%23",
+          "hot": 210352,
+          "tag": "综艺",
+          "best_rank": 9,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "后会友期",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+          "hot": 210012,
+          "tag": "新",
+          "best_rank": 30,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "我再也不羡慕熊能睡一整个冬天了",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E7%BE%A1%E6%85%95%E7%86%8A%E8%83%BD%E7%9D%A1%E4%B8%80%E6%95%B4%E4%B8%AA%E5%86%AC%E5%A4%A9%E4%BA%86%23",
+          "hot": 209806,
+          "best_rank": 31,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "ASML游说美国会保中国维修权",
+          "url": "https://s.weibo.com/weibo?q=ASML%E6%B8%B8%E8%AF%B4%E7%BE%8E%E5%9B%BD%E4%BC%9A%E4%BF%9D%E4%B8%AD%E5%9B%BD%E7%BB%B4%E4%BF%AE%E6%9D%83",
+          "hot": 209429,
+          "best_rank": 32,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "白小纯在告别信演的角色叫钟伟",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%9C%A8%E5%91%8A%E5%88%AB%E4%BF%A1%E6%BC%94%E7%9A%84%E8%A7%92%E8%89%B2%E5%8F%AB%E9%92%9F%E4%BC%9F%23",
+          "hot": 209190,
+          "tag": "新",
+          "best_rank": 33,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
         {
           "title": "退休副总两次申请返岗被拒",
           "url": "https://s.weibo.com/weibo?q=%E9%80%80%E4%BC%91%E5%89%AF%E6%80%BB%E4%B8%A4%E6%AC%A1%E7%94%B3%E8%AF%B7%E8%BF%94%E5%B2%97%E8%A2%AB%E6%8B%92",
@@ -16,6 +333,74 @@
           "best_rank": 1,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
           "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "沈腾听到马丽喊他老头的反应",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E5%90%AC%E5%88%B0%E9%A9%AC%E4%B8%BD%E5%96%8A%E4%BB%96%E8%80%81%E5%A4%B4%E7%9A%84%E5%8F%8D%E5%BA%94%23",
+          "hot": 196141,
+          "best_rank": 34,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "辛芷蕾认出自己车急喊别刮",
+          "url": "https://s.weibo.com/weibo?q=%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%AE%A4%E5%87%BA%E8%87%AA%E5%B7%B1%E8%BD%A6%E6%80%A5%E5%96%8A%E5%88%AB%E5%88%AE",
+          "hot": 182167,
+          "tag": "综艺",
+          "best_rank": 12,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "德罗赞将暂时离开掘金",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BE%B7%E7%BD%97%E8%B5%9E%E5%B0%86%E6%9A%82%E6%97%B6%E7%A6%BB%E5%BC%80%E6%8E%98%E9%87%91%23",
+          "hot": 173127,
+          "tag": "新",
+          "best_rank": 36,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "俄罗斯宣布对日反制",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6%23",
+          "hot": 171196,
+          "tag": "新",
+          "best_rank": 37,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "中国女子印尼遭快艇螺旋桨切断身亡",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%8D%B0%E5%B0%BC%E9%81%AD%E5%BF%AB%E8%89%87%E8%9E%BA%E6%97%8B%E6%A1%A8%E5%88%87%E6%96%AD%E8%BA%AB%E4%BA%A1",
+          "hot": 150972,
+          "best_rank": 16,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "店家用出生4天婴儿宣传双眼皮贴",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BA%97%E5%AE%B6%E7%94%A8%E5%87%BA%E7%94%9F4%E5%A4%A9%E5%A9%B4%E5%84%BF%E5%AE%A3%E4%BC%A0%E5%8F%8C%E7%9C%BC%E7%9A%AE%E8%B4%B4%23",
+          "hot": 148790,
+          "tag": "新",
+          "best_rank": 39,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "朋友借一万我出利息让他用借呗",
+          "url": "https://s.weibo.com/weibo?q=%E6%9C%8B%E5%8F%8B%E5%80%9F%E4%B8%80%E4%B8%87%E6%88%91%E5%87%BA%E5%88%A9%E6%81%AF%E8%AE%A9%E4%BB%96%E7%94%A8%E5%80%9F%E5%91%97",
+          "hot": 148587,
+          "tag": "新",
+          "best_rank": 40,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
         },
         {
@@ -28,6 +413,81 @@
           "appearances": 1
         },
         {
+          "title": "张昊玥维权被指闹得难看",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%98%8A%E7%8E%A5%E7%BB%B4%E6%9D%83%E8%A2%AB%E6%8C%87%E9%97%B9%E5%BE%97%E9%9A%BE%E7%9C%8B%23",
+          "hot": 142722,
+          "best_rank": 41,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "北京WB认证暖阳全能小队长",
+          "url": "https://s.weibo.com/weibo?q=%E5%8C%97%E4%BA%ACWB%E8%AE%A4%E8%AF%81%E6%9A%96%E9%98%B3%E5%85%A8%E8%83%BD%E5%B0%8F%E9%98%9F%E9%95%BF",
+          "hot": 140226,
+          "tag": "新",
+          "best_rank": 42,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "印尼快艇撞香蕉船事故嫌疑人已被捕",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%B0%E5%B0%BC%E5%BF%AB%E8%89%87%E6%92%9E%E9%A6%99%E8%95%89%E8%88%B9%E4%BA%8B%E6%95%85%E5%AB%8C%E7%96%91%E4%BA%BA%E5%B7%B2%E8%A2%AB%E6%8D%95%23",
+          "hot": 139624,
+          "tag": "新",
+          "best_rank": 43,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "肖战点赞自己获奖内容",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E7%82%B9%E8%B5%9E%E8%87%AA%E5%B7%B1%E8%8E%B7%E5%A5%96%E5%86%85%E5%AE%B9%23",
+          "hot": 139384,
+          "best_rank": 44,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "印度 歼10CE",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6+%E6%AD%BC10CE",
+          "hot": 127410,
+          "best_rank": 36,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "熊冬眠后第一次排便痛到低吼",
+          "url": "https://s.weibo.com/weibo?q=%E7%86%8A%E5%86%AC%E7%9C%A0%E5%90%8E%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%8E%92%E4%BE%BF%E7%97%9B%E5%88%B0%E4%BD%8E%E5%90%BC",
+          "hot": 125629,
+          "best_rank": 46,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "小鹏副董事长套现6800万",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E9%B9%8F%E5%89%AF%E8%91%A3%E4%BA%8B%E9%95%BF%E5%A5%97%E7%8E%B06800%E4%B8%87%23",
+          "hot": 122877,
+          "best_rank": 47,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "后会友期 文吉儿",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E6%96%87%E5%90%89%E5%84%BF",
+          "hot": 119185,
+          "tag": "热",
+          "best_rank": 21,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
           "title": "让世界看见我们的节日",
           "url": "https://s.weibo.com/weibo?q=%23%E8%AE%A9%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81%E6%88%91%E4%BB%AC%E7%9A%84%E8%8A%82%E6%97%A5%23",
           "hot": 110493,
@@ -37,28 +497,29 @@
           "appearances": 1
         },
         {
+          "title": "后会友期大结局提前",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E6%8F%90%E5%89%8D%23",
+          "hot": 103406,
+          "tag": "综艺",
+          "best_rank": 24,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "杰伦布朗安踏",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%B0%E4%BC%A6%E5%B8%83%E6%9C%97%E5%AE%89%E8%B8%8F%23",
+          "hot": 99254,
+          "best_rank": 50,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 1
+        },
+        {
           "title": "和父母同住免费的才是最贵的",
           "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E7%88%B6%E6%AF%8D%E5%90%8C%E4%BD%8F%E5%85%8D%E8%B4%B9%E7%9A%84%E6%89%8D%E6%98%AF%E6%9C%80%E8%B4%B5%E7%9A%84",
           "hot": 75727,
           "best_rank": 4,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "PEL补偿方案",
-          "url": "https://s.weibo.com/weibo?q=%23PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88%23",
-          "hot": 65690,
-          "best_rank": 5,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "金晨团队让她不要再提节目了",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86%23",
-          "hot": 64957,
-          "best_rank": 6,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
           "last_seen": "2026-12-25T05:35:11.562360555+08:00",
           "appearances": 1
@@ -84,50 +545,11 @@
           "appearances": 1
         },
         {
-          "title": "难怪女明星无论多瘦脸都是饱满的",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%9A%BE%E6%80%AA%E5%A5%B3%E6%98%8E%E6%98%9F%E6%97%A0%E8%AE%BA%E5%A4%9A%E7%98%A6%E8%84%B8%E9%83%BD%E6%98%AF%E9%A5%B1%E6%BB%A1%E7%9A%84%23",
-          "hot": 54437,
-          "tag": "综艺",
-          "best_rank": 9,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "吴永辉将离开字节跳动",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E6%B0%B8%E8%BE%89%E5%B0%86%E7%A6%BB%E5%BC%80%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%23",
-          "hot": 54320,
-          "best_rank": 10,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
           "title": "现发4怎么能做到这么不体面",
           "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%8F%914%E6%80%8E%E4%B9%88%E8%83%BD%E5%81%9A%E5%88%B0%E8%BF%99%E4%B9%88%E4%B8%8D%E4%BD%93%E9%9D%A2%23",
           "hot": 53930,
           "tag": "热",
           "best_rank": 11,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "辛芷蕾认出自己车急喊别刮",
-          "url": "https://s.weibo.com/weibo?q=%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%AE%A4%E5%87%BA%E8%87%AA%E5%B7%B1%E8%BD%A6%E6%80%A5%E5%96%8A%E5%88%AB%E5%88%AE",
-          "hot": 53324,
-          "tag": "综艺",
-          "best_rank": 12,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "卫健局介入15岁少年做CT摔落后身亡",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23",
-          "hot": 53179,
-          "tag": "热",
-          "best_rank": 13,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
           "last_seen": "2026-12-25T05:35:11.562360555+08:00",
           "appearances": 1
@@ -142,37 +564,10 @@
           "appearances": 1
         },
         {
-          "title": "女员工转正怀孕个体户承担高额社保",
-          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%91%98%E5%B7%A5%E8%BD%AC%E6%AD%A3%E6%80%80%E5%AD%95%E4%B8%AA%E4%BD%93%E6%88%B7%E6%89%BF%E6%8B%85%E9%AB%98%E9%A2%9D%E7%A4%BE%E4%BF%9D",
-          "hot": 52392,
-          "best_rank": 15,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "中国女子印尼遭快艇螺旋桨切断身亡",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E5%8D%B0%E5%B0%BC%E9%81%AD%E5%BF%AB%E8%89%87%E8%9E%BA%E6%97%8B%E6%A1%A8%E5%88%87%E6%96%AD%E8%BA%AB%E4%BA%A1",
-          "hot": 49973,
-          "best_rank": 16,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
           "title": "演员章家瑄丈夫施柏全猝逝",
           "url": "https://s.weibo.com/weibo?q=%23%E6%BC%94%E5%91%98%E7%AB%A0%E5%AE%B6%E7%91%84%E4%B8%88%E5%A4%AB%E6%96%BD%E6%9F%8F%E5%85%A8%E7%8C%9D%E9%80%9D%23",
           "hot": 37030,
           "best_rank": 17,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "村支书婚内出轨起诉抚养3非婚生子女",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E5%A9%9A%E5%86%85%E5%87%BA%E8%BD%A8%E8%B5%B7%E8%AF%89%E6%8A%9A%E5%85%BB3%E9%9D%9E%E5%A9%9A%E7%94%9F%E5%AD%90%E5%A5%B3%23",
-          "hot": 37003,
-          "best_rank": 18,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
           "last_seen": "2026-12-25T05:35:11.562360555+08:00",
           "appearances": 1
@@ -196,39 +591,10 @@
           "appearances": 1
         },
         {
-          "title": "后会友期 文吉儿",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E6%96%87%E5%90%89%E5%84%BF",
-          "hot": 36912,
-          "tag": "热",
-          "best_rank": 21,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
           "title": "PEL退票公告",
           "url": "https://s.weibo.com/weibo?q=%23PEL%E9%80%80%E7%A5%A8%E5%85%AC%E5%91%8A%23",
           "hot": 36907,
           "best_rank": 22,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "22岁女生痛经连吃6年布洛芬肾坏了",
-          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86%23",
-          "hot": 36900,
-          "best_rank": 23,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "后会友期大结局提前",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E6%8F%90%E5%89%8D%23",
-          "hot": 36559,
-          "tag": "综艺",
-          "best_rank": 24,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
           "last_seen": "2026-12-25T05:35:11.562360555+08:00",
           "appearances": 1
@@ -330,15 +696,6 @@
           "url": "https://s.weibo.com/weibo?q=%23%E7%BB%88%E4%BA%8E%E6%9C%89%E4%BA%BA%E6%8A%8A%E4%BB%80%E4%B9%88%E6%98%AF%E5%B9%B4%E7%BB%88%E5%A5%96%E8%AF%B4%E6%B8%85%E6%A5%9A%E4%BA%86%23",
           "hot": 26627,
           "best_rank": 35,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "印度 歼10CE",
-          "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6+%E6%AD%BC10CE",
-          "hot": 26618,
-          "best_rank": 36,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
           "last_seen": "2026-12-25T05:35:11.562360555+08:00",
           "appearances": 1
@@ -480,6 +837,33 @@
       "name": "抖音",
       "items": [
         {
+          "title": "人民日报：“经济寒冬论”是流感病毒",
+          "url": "https://www.douyin.com/search/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E2%80%9C%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA%E2%80%9D%E6%98%AF%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92",
+          "hot": 11928168,
+          "best_rank": 1,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "北民大四学生回应高速救火",
+          "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB",
+          "hot": 11439778,
+          "best_rank": 2,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "2026年这些纪录被刷新",
+          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0",
+          "hot": 11238376,
+          "best_rank": 3,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
           "title": "俄乌节日停火正式启动",
           "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E8%8A%82%E6%97%A5%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8",
           "hot": 11130164,
@@ -489,31 +873,13 @@
           "appearances": 1
         },
         {
-          "title": "人民日报：“经济寒冬论”是流感病毒",
-          "url": "https://www.douyin.com/search/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E2%80%9C%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA%E2%80%9D%E6%98%AF%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92",
-          "hot": 11098855,
-          "best_rank": 2,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "2026年这些纪录被刷新",
-          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0",
-          "hot": 11097881,
-          "best_rank": 3,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "北民大四学生回应高速救火",
-          "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB",
-          "hot": 11092626,
+          "title": "浙BA苍南81:77再胜宁波晋级",
+          "url": "https://www.douyin.com/search/%E6%B5%99BA%E8%8B%8D%E5%8D%9781:77%E5%86%8D%E8%83%9C%E5%AE%81%E6%B3%A2%E6%99%8B%E7%BA%A7",
+          "hot": 11101299,
           "best_rank": 4,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "让AI给你写一封信",
@@ -521,8 +887,8 @@
           "hot": 10530127,
           "best_rank": 5,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "喜欢的从来不是穿搭而是感觉",
@@ -530,7 +896,16 @@
           "hot": 10505501,
           "best_rank": 6,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "小奶酪甜品节爽吃测评",
+          "url": "https://www.douyin.com/search/%E5%B0%8F%E5%A5%B6%E9%85%AA%E7%94%9C%E5%93%81%E8%8A%82%E7%88%BD%E5%90%83%E6%B5%8B%E8%AF%84",
+          "hot": 10468024,
+          "best_rank": 6,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
         },
         {
@@ -539,8 +914,8 @@
           "hot": 9322936,
           "best_rank": 7,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "我的年度美味结算画面",
@@ -548,8 +923,8 @@
           "hot": 9289626,
           "best_rank": 8,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "我再也不愿见你在27年疲惫",
@@ -557,8 +932,8 @@
           "hot": 9277185,
           "best_rank": 9,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "我的年度大小事",
@@ -566,8 +941,8 @@
           "hot": 9202277,
           "best_rank": 10,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "新聊斋师徒默契直线升温",
@@ -575,8 +950,8 @@
           "hot": 9104148,
           "best_rank": 11,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "你一定觉得我坏",
@@ -584,8 +959,8 @@
           "hot": 9103183,
           "best_rank": 12,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "美顺与长生千禧年婚礼",
@@ -593,8 +968,26 @@
           "hot": 8889459,
           "best_rank": 13,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "新加坡巴士连撞45车 司机被击毙",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%B7%B4%E5%A3%AB%E8%BF%9E%E6%92%9E45%E8%BD%A6%20%E5%8F%B8%E6%9C%BA%E8%A2%AB%E5%87%BB%E6%AF%99",
+          "hot": 8838640,
+          "best_rank": 10,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
+        },
+        {
+          "title": "一颗赤子心去看更大的世界",
+          "url": "https://www.douyin.com/search/%E4%B8%80%E9%A2%97%E8%B5%A4%E5%AD%90%E5%BF%83%E5%8E%BB%E7%9C%8B%E6%9B%B4%E5%A4%A7%E7%9A%84%E4%B8%96%E7%95%8C",
+          "hot": 8601119,
+          "best_rank": 12,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "刘浩存新剧为黄轩撑腰",
@@ -602,7 +995,16 @@
           "hot": 8489494,
           "best_rank": 14,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "鸣潮二创已经卷到做电影了",
+          "url": "https://www.douyin.com/search/%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86",
+          "hot": 8457999,
+          "best_rank": 13,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
         },
         {
@@ -611,8 +1013,8 @@
           "hot": 8420087,
           "best_rank": 15,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "No.9卡点舞挑战",
@@ -620,26 +1022,35 @@
           "hot": 8332788,
           "best_rank": 16,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "所有人听到易立竞来了的反应",
+          "url": "https://www.douyin.com/search/%E6%89%80%E6%9C%89%E4%BA%BA%E5%90%AC%E5%88%B0%E6%98%93%E7%AB%8B%E7%AB%9E%E6%9D%A5%E4%BA%86%E7%9A%84%E5%8F%8D%E5%BA%94",
+          "hot": 8306415,
+          "best_rank": 15,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "虞书欣用天赋告别云初",
           "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%94%A8%E5%A4%A9%E8%B5%8B%E5%91%8A%E5%88%AB%E4%BA%91%E5%88%9D",
           "hot": 8287118,
-          "best_rank": 17,
+          "best_rank": 16,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "孙悦喊你交年度答卷",
           "url": "https://www.douyin.com/search/%E5%AD%99%E6%82%A6%E5%96%8A%E4%BD%A0%E4%BA%A4%E5%B9%B4%E5%BA%A6%E7%AD%94%E5%8D%B7",
           "hot": 8228651,
-          "best_rank": 18,
+          "best_rank": 17,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "紫色大丽花多角关系太刺激",
@@ -647,25 +1058,16 @@
           "hot": 7952247,
           "best_rank": 19,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
-          "title": "一颗赤子心去看更大的世界",
-          "url": "https://www.douyin.com/search/%E4%B8%80%E9%A2%97%E8%B5%A4%E5%AD%90%E5%BF%83%E5%8E%BB%E7%9C%8B%E6%9B%B4%E5%A4%A7%E7%9A%84%E4%B8%96%E7%95%8C",
-          "hot": 7881602,
-          "best_rank": 20,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "所有人听到易立竞来了的反应",
-          "url": "https://www.douyin.com/search/%E6%89%80%E6%9C%89%E4%BA%BA%E5%90%AC%E5%88%B0%E6%98%93%E7%AB%8B%E7%AB%9E%E6%9D%A5%E4%BA%86%E7%9A%84%E5%8F%8D%E5%BA%94",
-          "hot": 7838513,
-          "best_rank": 21,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "title": "李蠕蠕年度街拍视频大模仿",
+          "url": "https://www.douyin.com/search/%E6%9D%8E%E8%A0%95%E8%A0%95%E5%B9%B4%E5%BA%A6%E8%A1%97%E6%8B%8D%E8%A7%86%E9%A2%91%E5%A4%A7%E6%A8%A1%E4%BB%BF",
+          "hot": 7856844,
+          "best_rank": 19,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
         },
         {
@@ -674,8 +1076,8 @@
           "hot": 7811070,
           "best_rank": 22,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "谁家的小狗在拦路",
@@ -683,17 +1085,17 @@
           "hot": 7798886,
           "best_rank": 23,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "陈奕恒kisskiss",
           "url": "https://www.douyin.com/search/%E9%99%88%E5%A5%95%E6%81%92kisskiss",
           "hot": 7794280,
-          "best_rank": 24,
+          "best_rank": 23,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "赵雷你在歌里加了什么",
@@ -701,17 +1103,8 @@
           "hot": 7788343,
           "best_rank": 25,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
-        },
-        {
-          "title": "浙BA苍南81:77再胜宁波晋级",
-          "url": "https://www.douyin.com/search/%E6%B5%99BA%E8%8B%8D%E5%8D%9781:77%E5%86%8D%E8%83%9C%E5%AE%81%E6%B3%A2%E6%99%8B%E7%BA%A7",
-          "hot": 7780616,
-          "best_rank": 26,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "也门首都遭多架无人机袭击",
@@ -723,13 +1116,22 @@
           "appearances": 1
         },
         {
+          "title": "王嘉尔给老板们交工作日报了",
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E7%BB%99%E8%80%81%E6%9D%BF%E4%BB%AC%E4%BA%A4%E5%B7%A5%E4%BD%9C%E6%97%A5%E6%8A%A5%E4%BA%86",
+          "hot": 7759440,
+          "best_rank": 22,
+          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
           "title": "一年一度笑声大会爆笑开播",
           "url": "https://www.douyin.com/search/%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%AC%91%E5%A3%B0%E5%A4%A7%E4%BC%9A%E7%88%86%E7%AC%91%E5%BC%80%E6%92%AD",
           "hot": 7757424,
-          "best_rank": 28,
+          "best_rank": 27,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "让你模仿emoji没让你超越它",
@@ -737,8 +1139,8 @@
           "hot": 7755397,
           "best_rank": 29,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "杜兰特率火箭大胜76人",
@@ -746,8 +1148,8 @@
           "hot": 7749377,
           "best_rank": 30,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "乌拉圭1月1日起对中国公民免签",
@@ -762,18 +1164,27 @@
           "title": "AI短剧和公益的适配度",
           "url": "https://www.douyin.com/search/AI%E7%9F%AD%E5%89%A7%E5%92%8C%E5%85%AC%E7%9B%8A%E7%9A%84%E9%80%82%E9%85%8D%E5%BA%A6",
           "hot": 7734388,
-          "best_rank": 32,
+          "best_rank": 31,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "尼克斯4年2.2亿续约唐斯",
+          "url": "https://www.douyin.com/search/%E5%B0%BC%E5%85%8B%E6%96%AF4%E5%B9%B42.2%E4%BA%BF%E7%BB%AD%E7%BA%A6%E5%94%90%E6%96%AF",
+          "hot": 7728683,
+          "best_rank": 25,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
         },
         {
-          "title": "王嘉尔给老板们交工作日报了",
-          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E7%BB%99%E8%80%81%E6%9D%BF%E4%BB%AC%E4%BA%A4%E5%B7%A5%E4%BD%9C%E6%97%A5%E6%8A%A5%E4%BA%86",
-          "hot": 7728018,
-          "best_rank": 33,
-          "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "title": "再见了离去的2026",
+          "url": "https://www.douyin.com/search/%E5%86%8D%E8%A7%81%E4%BA%86%E7%A6%BB%E5%8E%BB%E7%9A%842026",
+          "hot": 7728330,
+          "best_rank": 26,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
         },
         {
@@ -782,8 +1193,8 @@
           "hot": 7724550,
           "best_rank": 34,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "新聊斋副本通关解锁兰若寺",
@@ -800,8 +1211,8 @@
           "hot": 7722752,
           "best_rank": 36,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "天塌下来有我的穿搭顶着",
@@ -809,8 +1220,8 @@
           "hot": 7722751,
           "best_rank": 37,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "罗素兄弟回应复联5差评",
@@ -818,8 +1229,8 @@
           "hot": 7721929,
           "best_rank": 38,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "窗外摇曳着紫色的风铃",
@@ -836,8 +1247,8 @@
           "hot": 7708553,
           "best_rank": 40,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "买束花送给自己",
@@ -845,8 +1256,8 @@
           "hot": 7706987,
           "best_rank": 41,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "明日乐园末世无限流好爽",
@@ -854,8 +1265,8 @@
           "hot": 7703433,
           "best_rank": 42,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "杨超越温柔旗袍风完全民国大小姐",
@@ -863,8 +1274,8 @@
           "hot": 7697886,
           "best_rank": 43,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "闭着眼睛都能打的键盘挑战",
@@ -872,7 +1283,16 @@
           "hot": 7690182,
           "best_rank": 44,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "洛洛历险记导演在抖音有问必答",
+          "url": "https://www.douyin.com/search/%E6%B4%9B%E6%B4%9B%E5%8E%86%E9%99%A9%E8%AE%B0%E5%AF%BC%E6%BC%94%E5%9C%A8%E6%8A%96%E9%9F%B3%E6%9C%89%E9%97%AE%E5%BF%85%E7%AD%94",
+          "hot": 7686654,
+          "best_rank": 41,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
         },
         {
@@ -890,8 +1310,8 @@
           "hot": 7685791,
           "best_rank": 46,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "Meta首席AI官回顾Muse如何诞生",
@@ -915,9 +1335,18 @@
           "title": "抖梗也有自己的年终总结",
           "url": "https://www.douyin.com/search/%E6%8A%96%E6%A2%97%E4%B9%9F%E6%9C%89%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
           "hot": 7680233,
-          "best_rank": 49,
+          "best_rank": 44,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "胡静古早学生照太美了",
+          "url": "https://www.douyin.com/search/%E8%83%A1%E9%9D%99%E5%8F%A4%E6%97%A9%E5%AD%A6%E7%94%9F%E7%85%A7%E5%A4%AA%E7%BE%8E%E4%BA%86",
+          "hot": 7678671,
+          "best_rank": 43,
+          "first_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
           "appearances": 1
         }
       ]
@@ -934,8 +1363,8 @@
           "tag": "热",
           "best_rank": 1,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "耗时三年拍下古诗词里的中国",
@@ -945,8 +1374,8 @@
           "tag": "热",
           "best_rank": 2,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "我拍到了海鸥雨",
@@ -955,8 +1384,8 @@
           "hot_text": "903.2w",
           "best_rank": 3,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "超日常美食教程速来get",
@@ -965,8 +1394,8 @@
           "hot_text": "886w",
           "best_rank": 4,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "定格这一刻的日照金山",
@@ -975,8 +1404,8 @@
           "hot_text": "871.1w",
           "best_rank": 5,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "你可以永远相信赛里木湖的美景",
@@ -986,8 +1415,8 @@
           "tag": "热",
           "best_rank": 6,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "拼豆上也可以作画了",
@@ -997,8 +1426,8 @@
           "tag": "热",
           "best_rank": 7,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "我的家庭旅行更像是打副本",
@@ -1007,8 +1436,8 @@
           "hot_text": "737.1w",
           "best_rank": 8,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "原来古诗词里的河南真的存在",
@@ -1018,8 +1447,8 @@
           "tag": "热",
           "best_rank": 9,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "蒸出了奶香爆米花馒头",
@@ -1029,8 +1458,8 @@
           "tag": "热",
           "best_rank": 10,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "这可能是江西最被低估的一座山",
@@ -1039,8 +1468,8 @@
           "hot_text": "703w",
           "best_rank": 11,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "海边日落赴一场温柔约会",
@@ -1050,8 +1479,8 @@
           "tag": "热",
           "best_rank": 12,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "拼豆也能当火漆印章玩",
@@ -1060,8 +1489,8 @@
           "hot_text": "241.7w",
           "best_rank": 13,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "我创造了新型遛狗法",
@@ -1071,8 +1500,8 @@
           "tag": "热",
           "best_rank": 14,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "用镜头捕捉四季如画",
@@ -1082,8 +1511,8 @@
           "tag": "热",
           "best_rank": 15,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "笔墨重现课本诗意",
@@ -1092,8 +1521,8 @@
           "hot_text": "213.5w",
           "best_rank": 16,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "拍到了洱海的丁达尔效应",
@@ -1103,8 +1532,8 @@
           "tag": "热",
           "best_rank": 17,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "珠圆玉润妆完全是淡颜天菜",
@@ -1114,8 +1543,8 @@
           "tag": "热",
           "best_rank": 18,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "碎钻美甲指尖藏着细碎星光",
@@ -1124,8 +1553,8 @@
           "hot_text": "184.5w",
           "best_rank": 19,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         },
         {
           "title": "我来当旅行中的颜色猎手",
@@ -1135,8 +1564,8 @@
           "tag": "热",
           "best_rank": 20,
           "first_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "last_seen": "2026-12-25T05:35:11.562360555+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-25T09:52:00.821895382+08:00",
+          "appearances": 2
         }
       ]
     }
