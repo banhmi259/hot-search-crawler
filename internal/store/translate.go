@@ -50,7 +50,9 @@ func translate(titles []string) (map[string]string, error) {
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode != http.StatusOK {
-		return nil, fmt.Errorf("dịch lỗi: HTTP %d", resp.StatusCode)
+		var e map[string]any
+		_ = json.NewDecoder(resp.Body).Decode(&e)
+		return nil, fmt.Errorf("dịch lỗi: HTTP %d: %v", resp.StatusCode, e["error"])
 	}
 
 	var data struct {
