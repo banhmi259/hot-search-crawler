@@ -27,6 +27,8 @@ func translate(titles []string) (map[string]string, error) {
 		return nil, err
 	}
 	prompt := "Dịch từng tiêu đề tin hot Douyin trong mảng JSON sang tiếng Việt tự nhiên, ngắn gọn. " +
+		"Với biệt danh người nổi tiếng hoặc tiếng lóng, dịch theo nghĩa thật, " +
+		"ví dụ 浓眉 trong tin bóng rổ là Anthony Davis. " +
 		`Trả về JSON dạng {"t": [...]}, cùng số phần tử và cùng thứ tự.`
 	body, err := json.Marshal(map[string]any{
 		"model": "deepseek-flash",
