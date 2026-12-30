@@ -11,26 +11,32 @@ import (
 	"time"
 )
 
-var translateURL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+var translateURL = "https://api.deepseek.com/chat/completions"
 
 var translations map[string]string
 
-// translate dịch mọi tiêu đề bằng Gemini trong một request.
+// translate dịch mọi tiêu đề bằng DeepSeek trong một request.
 func translate(titles []string) (map[string]string, error) {
-	key := os.Getenv("GEMINI_API_KEY")
+	key := os.Getenv("DEEPSEEK_API_KEY")
 	if key == "" {
-		return nil, errors.New("dịch lỗi: chưa có GEMINI_API_KEY")
+		return nil, errors.New("dịch lỗi: chưa có DEEPSEEK_API_KEY")
 	}
 
 	input, err := json.Marshal(titles)
 	if err != nil {
 		return nil, err
 	}
-	prompt := "Dịch từng tiêu đề tin hot Douyin trong mảng JSON sau sang tiếng Việt tự nhiên, ngắn gọn. " +
-		"Trả về đúng một mảng JSON các chuỗi, cùng số phần tử và cùng thứ tự.\n" + string(input)
+	prompt := "Dịch từng tiêu đề tin hot Douyin trong mảng JSON sang tiếng Việt tự nhiên, ngắn gọn. " +
+		`Trả về JSON dạng {"t": [...]}, cùng số phần tử và cùng thứ tự.`
 	body, err := json.Marshal(map[string]any{
-		"contents":         []any{map[string]any{"parts": []any{map[string]any{"text": prompt}}}},
-		"generationConfig": map[string]any{"responseMimeType": "application/json"},
+		"model": "deepseek-flash",
+		"messages": []any{
+			map[string]any{"role": "system", "content": prompt},
+			map[string]any{"role": "user", "content": string(input)},
+		},
+		"response_format": map[string]any{"type": "json_object"},
+		"thinking":        map[string]any{"type": "disabled"},
+		"max_tokens":      8000,
 	})
 	if err != nil {
 		return nil, err
@@ -41,7 +47,7 @@ func translate(titles []string) (map[string]string, error) {
 		return nil, err
 	}
 	req.Header.Set("Content-Type", "application/json")
-	req.Header.Set("x-goog-api-key", key)
+	req.Header.Set("Authorization", "Bearer "+key)
 
 	client := &http.Client{Timeout: 90 * time.Second}
 	resp, err := client.Do(req)
@@ -56,29 +62,26 @@ func translate(titles []string) (map[string]string, error) {
 	}
 
 	var data struct {
-		Candidates []struct {
-			Content struct {
-				Parts []struct {
-					Text string `json:"text"`
-				} `json:"parts"`
-			} `json:"content"`
-		} `json:"candidates"`
+		Choices []struct {
+			Message struct {
+				Content string `json:"content"`
+			} `json:"message"`
+		} `json:"choices"`
 	}
 	if err := json.NewDecoder(resp.Body).Decode(&data); err != nil {
 		return nil, err
 	}
-	if len(data.Candidates) == 0 {
+	if len(data.Choices) == 0 {
 		return nil, errors.New("dịch lỗi: phản hồi rỗng")
 	}
-	var text strings.Builder
-	for _, p := range data.Candidates[0].Content.Parts {
-		text.WriteString(p.Text)
-	}
 
-	var lines []string
-	if err := json.Unmarshal([]byte(text.String()), &lines); err != nil {
+	var out struct {
+		T []string `json:"t"`
+	}
+	if err := json.Unmarshal([]byte(data.Choices[0].Message.Content), &out); err != nil {
 		return nil, fmt.Errorf("dịch lỗi: %w", err)
 	}
+	lines := out.T
 	if len(lines) != len(titles) {
 		return nil, fmt.Errorf("dịch lỗi: %d dòng, cần %d", len(lines), len(titles))
 	}
