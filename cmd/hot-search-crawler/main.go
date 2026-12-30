@@ -198,8 +198,8 @@ func runOnce(
 		}
 		logger.Info("归档已写入", "path", archivePath)
 
-		if cfg.updateReadme {
-			if err := st.UpdateReadme(cfg.readme, summary); err != nil {
+		if cfg.updateReadme && okBoards > 0 {
+			if err := st.WriteReport(cfg.readme, snapshot, summary); err != nil {
 				logger.Error("更新 README 失败", "error", err)
 				return 1
 			}

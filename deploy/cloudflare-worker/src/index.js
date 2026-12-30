@@ -1,4 +1,4 @@
-const REPO = "solarhell/hot-search-crawler";
+const REPO = "banhmi259/hot-search-crawler";
 const API_BASE = "https://api.github.com";
 const REF = "main";
 

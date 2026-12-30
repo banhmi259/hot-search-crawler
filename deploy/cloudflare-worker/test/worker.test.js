@@ -25,7 +25,7 @@ test("dispatchWorkflow posts to the workflow dispatch endpoint", async () => {
   assert.equal(calls.length, 1);
   assert.equal(
     calls[0].url,
-    "https://api.github.com/repos/solarhell/hot-search-crawler/actions/workflows/live.yml/dispatches",
+    "https://api.github.com/repos/banhmi259/hot-search-crawler/actions/workflows/live.yml/dispatches",
   );
   assert.equal(calls[0].init.method, "POST");
   assert.equal(calls[0].init.headers.Authorization, "Bearer test-token");

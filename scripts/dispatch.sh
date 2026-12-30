@@ -8,7 +8,7 @@
 # 不要把 token 写进仓库或命令行历史。
 set -euo pipefail
 
-repo="${REPO:-solarhell/hot-search-crawler}"
+repo="${REPO:-banhmi259/hot-search-crawler}"
 workflow="${1:-live.yml}"
 ref="${REF:-main}"
 
