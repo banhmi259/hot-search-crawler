@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"net/http"
 	"os"
+	"strconv"
 	"strings"
 	"time"
 )
@@ -22,14 +23,23 @@ func translate(titles []string) (map[string]string, error) {
 		return nil, errors.New("dịch lỗi: chưa có DEEPSEEK_API_KEY")
 	}
 
-	input, err := json.Marshal(titles)
+	// Đánh số tiêu đề (bỏ trùng) để thiếu một dòng cũng không lệch các dòng khác.
+	numbered := map[string]string{}
+	seen := map[string]bool{}
+	for _, t := range titles {
+		if !seen[t] {
+			seen[t] = true
+			numbered[strconv.Itoa(len(numbered)+1)] = t
+		}
+	}
+	input, err := json.Marshal(numbered)
 	if err != nil {
 		return nil, err
 	}
-	prompt := "Dịch từng tiêu đề tin hot Douyin trong mảng JSON sang tiếng Việt tự nhiên, ngắn gọn. " +
+	prompt := "Dịch từng tiêu đề tin hot Douyin trong đối tượng JSON sang tiếng Việt tự nhiên, ngắn gọn. " +
 		"Với biệt danh người nổi tiếng hoặc tiếng lóng, dịch theo nghĩa thật, " +
 		"ví dụ 浓眉 trong tin bóng rổ là Anthony Davis. " +
-		`Trả về JSON dạng {"t": [...]}, cùng số phần tử và cùng thứ tự.`
+		"Trả về một đối tượng JSON giữ nguyên các khóa, mỗi giá trị là bản dịch."
 	body, err := json.Marshal(map[string]any{
 		"model": "deepseek-flash",
 		"messages": []any{
@@ -77,19 +87,13 @@ func translate(titles []string) (map[string]string, error) {
 		return nil, errors.New("dịch lỗi: phản hồi rỗng")
 	}
 
-	var out struct {
-		T []string `json:"t"`
-	}
+	var out map[string]string
 	if err := json.Unmarshal([]byte(data.Choices[0].Message.Content), &out); err != nil {
 		return nil, fmt.Errorf("dịch lỗi: %w", err)
 	}
-	lines := out.T
-	if len(lines) != len(titles) {
-		return nil, fmt.Errorf("dịch lỗi: %d dòng, cần %d", len(lines), len(titles))
-	}
-	result := make(map[string]string, len(titles))
-	for i, t := range titles {
-		result[t] = strings.TrimSpace(lines[i])
+	result := make(map[string]string, len(numbered))
+	for id, t := range numbered {
+		result[t] = strings.TrimSpace(out[id])
 	}
 	return result, nil
 }
