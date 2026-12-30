@@ -17,8 +17,15 @@ var translations map[string]string
 // translate dịch mọi tiêu đề trong một request, mỗi tiêu đề một dòng.
 func translate(titles []string) (map[string]string, error) {
 	client := &http.Client{Timeout: 20 * time.Second}
-	resp, err := client.PostForm(translateURL+"?client=gtx&sl=zh-CN&tl=vi&dt=t",
-		url.Values{"q": {strings.Join(titles, "\n")}})
+	form := url.Values{"q": {strings.Join(titles, "\n")}}.Encode()
+	req, err := http.NewRequest(http.MethodPost,
+		translateURL+"?client=gtx&sl=zh-CN&tl=vi&dt=t", strings.NewReader(form))
+	if err != nil {
+		return nil, err
+	}
+	req.Header.Set("Content-Type", "application/x-www-form-urlencoded")
+	req.Header.Set("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130.0 Safari/537.36")
+	resp, err := client.Do(req)
 	if err != nil {
 		return nil, err
 	}
