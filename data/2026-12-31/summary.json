@@ -2,12 +2,30 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-31T15:25:27.154998667+08:00",
+  "updated_at": "2026-12-31T23:46:57.706714694+08:00",
   "boards": [
     {
       "platform": "douyin",
       "name": "抖音",
       "items": [
+        {
+          "title": "查收习近平主席的新年祝福",
+          "url": "https://www.douyin.com/search/%E6%9F%A5%E6%94%B6%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F",
+          "hot": 12072830,
+          "best_rank": 1,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "习近平：努力建设世界一流军队",
+          "url": "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%9A%E5%8A%AA%E5%8A%9B%E5%BB%BA%E8%AE%BE%E4%B8%96%E7%95%8C%E4%B8%80%E6%B5%81%E5%86%9B%E9%98%9F",
+          "hot": 11781708,
+          "best_rank": 2,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
         {
           "title": "总台央视跨年晚会来了",
           "url": "https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86",
@@ -18,13 +36,22 @@
           "appearances": 3
         },
         {
+          "title": "带着热爱和期许一起奔赴2027",
+          "url": "https://www.douyin.com/search/%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027",
+          "hot": 11551045,
+          "best_rank": 3,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
           "title": "2026年最后一天",
           "url": "https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9",
           "hot": 11526390,
           "best_rank": 2,
           "first_seen": "2026-12-31T08:04:59.649453186+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 3
         },
         {
           "title": "明年“国补”继续",
@@ -131,8 +158,8 @@
           "hot": 10477826,
           "best_rank": 6,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "听永乐大钟108响迎新年",
@@ -140,8 +167,8 @@
           "hot": 9435540,
           "best_rank": 7,
           "first_seen": "2026-12-31T02:05:03.415898439+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 3
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 4
         },
         {
           "title": "1月8日24时油价预计上调",
@@ -185,8 +212,8 @@
           "hot": 9336834,
           "best_rank": 9,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "年末将至请健康请幸福请顺利",
@@ -248,8 +275,8 @@
           "hot": 9289203,
           "best_rank": 11,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "2026年度回忆录",
@@ -259,6 +286,15 @@
           "first_seen": "2026-12-31T02:05:03.415898439+08:00",
           "last_seen": "2026-12-31T15:25:25.739493791+08:00",
           "appearances": 3
+        },
+        {
+          "title": "想看看你的跨年IP",
+          "url": "https://www.douyin.com/search/%E6%83%B3%E7%9C%8B%E7%9C%8B%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4IP",
+          "hot": 9236438,
+          "best_rank": 5,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
         },
         {
           "title": "元旦高速不免费",
@@ -342,13 +378,22 @@
           "appearances": 3
         },
         {
+          "title": "2027新年贺词金句",
+          "url": "https://www.douyin.com/search/2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5",
+          "hot": 8815575,
+          "best_rank": 6,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
           "title": "过年气氛组炒货已就位",
           "url": "https://www.douyin.com/search/%E8%BF%87%E5%B9%B4%E6%B0%94%E6%B0%9B%E7%BB%84%E7%82%92%E8%B4%A7%E5%B7%B2%E5%B0%B1%E4%BD%8D",
           "hot": 8790494,
-          "best_rank": 23,
+          "best_rank": 17,
           "first_seen": "2026-12-31T02:05:03.415898439+08:00",
-          "last_seen": "2026-12-31T08:04:59.649453186+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 3
         },
         {
           "title": "晒出我的年度好衣服",
@@ -356,8 +401,8 @@
           "hot": 8700282,
           "best_rank": 21,
           "first_seen": "2026-12-31T02:05:03.415898439+08:00",
-          "last_seen": "2026-12-31T08:04:59.649453186+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 3
         },
         {
           "title": "美顺与长生过日子CP进行曲",
@@ -396,6 +441,15 @@
           "appearances": 2
         },
         {
+          "title": "新年贺词的暖心话",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D",
+          "hot": 7842717,
+          "best_rank": 7,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
           "title": "人脉哥吴伯滔byebye2026来了",
           "url": "https://www.douyin.com/search/%E4%BA%BA%E8%84%89%E5%93%A5%E5%90%B4%E4%BC%AF%E6%BB%94byebye2026%E6%9D%A5%E4%BA%86",
           "hot": 7837893,
@@ -403,6 +457,15 @@
           "first_seen": "2026-12-31T02:05:03.415898439+08:00",
           "last_seen": "2026-12-31T15:25:25.739493791+08:00",
           "appearances": 3
+        },
+        {
+          "title": "新年贺词为啥元旦前夕发",
+          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E4%B8%BA%E5%95%A5%E5%85%83%E6%97%A6%E5%89%8D%E5%A4%95%E5%8F%91",
+          "hot": 7831522,
+          "best_rank": 8,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
         },
         {
           "title": "雪中动画老黄六千里绝唱",
@@ -419,8 +482,8 @@
           "hot": 7808411,
           "best_rank": 22,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "新英雄伏鹤究竟强不强",
@@ -430,6 +493,33 @@
           "first_seen": "2026-12-31T02:05:03.415898439+08:00",
           "last_seen": "2026-12-31T08:04:59.649453186+08:00",
           "appearances": 2
+        },
+        {
+          "title": "古筝弹出千军万马气势",
+          "url": "https://www.douyin.com/search/%E5%8F%A4%E7%AD%9D%E5%BC%B9%E5%87%BA%E5%8D%83%E5%86%9B%E4%B8%87%E9%A9%AC%E6%B0%94%E5%8A%BF",
+          "hot": 7799401,
+          "best_rank": 9,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "用BoomClap迎接2027",
+          "url": "https://www.douyin.com/search/%E7%94%A8BoomClap%E8%BF%8E%E6%8E%A52027",
+          "hot": 7795157,
+          "best_rank": 10,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "浙江卫视跨年演唱会",
+          "url": "https://www.douyin.com/search/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 7793568,
+          "best_rank": 11,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
         },
         {
           "title": "运动员年度总结时间到",
@@ -450,6 +540,15 @@
           "appearances": 2
         },
         {
+          "title": "好好生活的你就很了不起",
+          "url": "https://www.douyin.com/search/%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BD%A0%E5%B0%B1%E5%BE%88%E4%BA%86%E4%B8%8D%E8%B5%B7",
+          "hot": 7785470,
+          "best_rank": 12,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
           "title": "舒畅的年度穿搭傻妞返场",
           "url": "https://www.douyin.com/search/%E8%88%92%E7%95%85%E7%9A%84%E5%B9%B4%E5%BA%A6%E7%A9%BF%E6%90%AD%E5%82%BB%E5%A6%9E%E8%BF%94%E5%9C%BA",
           "hot": 7780617,
@@ -464,8 +563,8 @@
           "hot": 7777950,
           "best_rank": 23,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "AI诗人演唱会你听过吗",
@@ -474,6 +573,24 @@
           "best_rank": 36,
           "first_seen": "2026-12-31T08:04:59.649453186+08:00",
           "last_seen": "2026-12-31T08:04:59.649453186+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "东方跨年盛典",
+          "url": "https://www.douyin.com/search/%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E7%9B%9B%E5%85%B8",
+          "hot": 7768255,
+          "best_rank": 14,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "江苏卫视跨年演唱会",
+          "url": "https://www.douyin.com/search/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 7757549,
+          "best_rank": 15,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
           "appearances": 1
         },
         {
@@ -498,10 +615,10 @@
           "title": "新的一年我们都要快乐幸福",
           "url": "https://www.douyin.com/search/%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E6%88%91%E4%BB%AC%E9%83%BD%E8%A6%81%E5%BF%AB%E4%B9%90%E5%B9%B8%E7%A6%8F",
           "hot": 7753215,
-          "best_rank": 25,
+          "best_rank": 23,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "新年第一杯暖饮被好朋友承包了",
@@ -536,8 +653,17 @@
           "hot": 7738262,
           "best_rank": 39,
           "first_seen": "2026-12-31T08:04:59.649453186+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 2
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 3
+        },
+        {
+          "title": "童年老伙计们陪我过新年了",
+          "url": "https://www.douyin.com/search/%E7%AB%A5%E5%B9%B4%E8%80%81%E4%BC%99%E8%AE%A1%E4%BB%AC%E9%99%AA%E6%88%91%E8%BF%87%E6%96%B0%E5%B9%B4%E4%BA%86",
+          "hot": 7737336,
+          "best_rank": 16,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
         },
         {
           "title": "展博 我也有勇气跳过很多东西了",
@@ -621,6 +747,15 @@
           "appearances": 2
         },
         {
+          "title": "埃及舞和法老疼是怎样诞生的",
+          "url": "https://www.douyin.com/search/%E5%9F%83%E5%8F%8A%E8%88%9E%E5%92%8C%E6%B3%95%E8%80%81%E7%96%BC%E6%98%AF%E6%80%8E%E6%A0%B7%E8%AF%9E%E7%94%9F%E7%9A%84",
+          "hot": 7724270,
+          "best_rank": 18,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
           "title": "冷都女神图群发",
           "url": "https://www.douyin.com/search/%E5%86%B7%E9%83%BD%E5%A5%B3%E7%A5%9E%E5%9B%BE%E7%BE%A4%E5%8F%91",
           "hot": 7724163,
@@ -628,6 +763,15 @@
           "first_seen": "2026-12-31T02:05:03.415898439+08:00",
           "last_seen": "2026-12-31T08:04:59.649453186+08:00",
           "appearances": 2
+        },
+        {
+          "title": "2027四川卫视国风跨年夜",
+          "url": "https://www.douyin.com/search/2027%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E5%9B%BD%E9%A3%8E%E8%B7%A8%E5%B9%B4%E5%A4%9C",
+          "hot": 7723146,
+          "best_rank": 19,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
         },
         {
           "title": "交换一张AI新年壁纸",
@@ -678,37 +822,55 @@
           "title": "雪中悍刀行第六集夯爆了",
           "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E7%AC%AC%E5%85%AD%E9%9B%86%E5%A4%AF%E7%88%86%E4%BA%86",
           "hot": 7717108,
-          "best_rank": 37,
+          "best_rank": 25,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "跨年高手已解锁新地图",
           "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E9%AB%98%E6%89%8B%E5%B7%B2%E8%A7%A3%E9%94%81%E6%96%B0%E5%9C%B0%E5%9B%BE",
           "hot": 7715988,
-          "best_rank": 38,
+          "best_rank": 29,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "秋冬古早韩系穿搭发力了",
           "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%8F%A4%E6%97%A9%E9%9F%A9%E7%B3%BB%E7%A9%BF%E6%90%AD%E5%8F%91%E5%8A%9B%E4%BA%86",
           "hot": 7711730,
-          "best_rank": 42,
+          "best_rank": 39,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "2027跨年文案",
+          "url": "https://www.douyin.com/search/2027%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88",
+          "hot": 7711501,
+          "best_rank": 20,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "杨紫东方跨年一会见",
+          "url": "https://www.douyin.com/search/%E6%9D%A8%E7%B4%AB%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E4%B8%80%E4%BC%9A%E8%A7%81",
+          "hot": 7710740,
+          "best_rank": 21,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
           "appearances": 1
         },
         {
           "title": "福州的跨年邀请函好有人情味",
           "url": "https://www.douyin.com/search/%E7%A6%8F%E5%B7%9E%E7%9A%84%E8%B7%A8%E5%B9%B4%E9%82%80%E8%AF%B7%E5%87%BD%E5%A5%BD%E6%9C%89%E4%BA%BA%E6%83%85%E5%91%B3",
           "hot": 7709640,
-          "best_rank": 44,
+          "best_rank": 41,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "美式Downtown Girl穿搭",
@@ -717,6 +879,15 @@
           "best_rank": 46,
           "first_seen": "2026-12-31T02:05:03.415898439+08:00",
           "last_seen": "2026-12-31T02:05:03.415898439+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "陈楚生汕头演唱会",
+          "url": "https://www.douyin.com/search/%E9%99%88%E6%A5%9A%E7%94%9F%E6%B1%95%E5%A4%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 7706972,
+          "best_rank": 24,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
           "appearances": 1
         },
         {
@@ -741,10 +912,10 @@
           "title": "方圆脸必学修容思路",
           "url": "https://www.douyin.com/search/%E6%96%B9%E5%9C%86%E8%84%B8%E5%BF%85%E5%AD%A6%E4%BF%AE%E5%AE%B9%E6%80%9D%E8%B7%AF",
           "hot": 7705659,
-          "best_rank": 47,
+          "best_rank": 46,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "appearances": 1
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
         },
         {
           "title": "小个子冬日松弛随性穿搭",
@@ -765,6 +936,15 @@
           "appearances": 1
         },
         {
+          "title": "张杰跨年演唱会直播",
+          "url": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9B%B4%E6%92%AD",
+          "hot": 7703425,
+          "best_rank": 26,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
           "title": "杨雨光在线批作业",
           "url": "https://www.douyin.com/search/%E6%9D%A8%E9%9B%A8%E5%85%89%E5%9C%A8%E7%BA%BF%E6%89%B9%E4%BD%9C%E4%B8%9A",
           "hot": 7701443,
@@ -774,12 +954,102 @@
           "appearances": 1
         },
         {
+          "title": "和青稚一起跳新年将至手势舞",
+          "url": "https://www.douyin.com/search/%E5%92%8C%E9%9D%92%E7%A8%9A%E4%B8%80%E8%B5%B7%E8%B7%B3%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E",
+          "hot": 7699368,
+          "best_rank": 27,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "徐若晗就这样du进2027",
+          "url": "https://www.douyin.com/search/%E5%BE%90%E8%8B%A5%E6%99%97%E5%B0%B1%E8%BF%99%E6%A0%B7du%E8%BF%9B2027",
+          "hot": 7697397,
+          "best_rank": 28,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
           "title": "精灵坠崖的银河与蓝海",
           "url": "https://www.douyin.com/search/%E7%B2%BE%E7%81%B5%E5%9D%A0%E5%B4%96%E7%9A%84%E9%93%B6%E6%B2%B3%E4%B8%8E%E8%93%9D%E6%B5%B7",
           "hot": 7688860,
-          "best_rank": 49,
+          "best_rank": 43,
           "first_seen": "2026-12-31T15:25:25.739493791+08:00",
-          "last_seen": "2026-12-31T15:25:25.739493791+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 2
+        },
+        {
+          "title": "Roblox小镇专属BGM好好哭",
+          "url": "https://www.douyin.com/search/Roblox%E5%B0%8F%E9%95%87%E4%B8%93%E5%B1%9EBGM%E5%A5%BD%E5%A5%BD%E5%93%AD",
+          "hot": 7682631,
+          "best_rank": 32,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "谁来带带鞠婧祎打超自然",
+          "url": "https://www.douyin.com/search/%E8%B0%81%E6%9D%A5%E5%B8%A6%E5%B8%A6%E9%9E%A0%E5%A9%A7%E7%A5%8E%E6%89%93%E8%B6%85%E8%87%AA%E7%84%B6",
+          "hot": 7682102,
+          "best_rank": 33,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "长生婚后偷偷给美顺家寄钱",
+          "url": "https://www.douyin.com/search/%E9%95%BF%E7%94%9F%E5%A9%9A%E5%90%8E%E5%81%B7%E5%81%B7%E7%BB%99%E7%BE%8E%E9%A1%BA%E5%AE%B6%E5%AF%84%E9%92%B1",
+          "hot": 7681308,
+          "best_rank": 35,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "完美世界帝关之战特别篇开播",
+          "url": "https://www.douyin.com/search/%E5%AE%8C%E7%BE%8E%E4%B8%96%E7%95%8C%E5%B8%9D%E5%85%B3%E4%B9%8B%E6%88%98%E7%89%B9%E5%88%AB%E7%AF%87%E5%BC%80%E6%92%AD",
+          "hot": 7677379,
+          "best_rank": 37,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "李荣浩广州演唱会",
+          "url": "https://www.douyin.com/search/%E6%9D%8E%E8%8D%A3%E6%B5%A9%E5%B9%BF%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "hot": 7675301,
+          "best_rank": 38,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "大家一起喜洋洋手势舞",
+          "url": "https://www.douyin.com/search/%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%96%9C%E6%B4%8B%E6%B4%8B%E6%89%8B%E5%8A%BF%E8%88%9E",
+          "hot": 7671304,
+          "best_rank": 42,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "留下一句告别",
+          "url": "https://www.douyin.com/search/%E7%95%99%E4%B8%8B%E4%B8%80%E5%8F%A5%E5%91%8A%E5%88%AB",
+          "hot": 7665620,
+          "best_rank": 44,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "appearances": 1
+        },
+        {
+          "title": "猫耳帽配双摄可爱双倍暴击",
+          "url": "https://www.douyin.com/search/%E7%8C%AB%E8%80%B3%E5%B8%BD%E9%85%8D%E5%8F%8C%E6%91%84%E5%8F%AF%E7%88%B1%E5%8F%8C%E5%80%8D%E6%9A%B4%E5%87%BB",
+          "hot": 7661221,
+          "best_rank": 45,
+          "first_seen": "2026-12-31T23:46:56.312143289+08:00",
+          "last_seen": "2026-12-31T23:46:56.312143289+08:00",
           "appearances": 1
         }
       ]
